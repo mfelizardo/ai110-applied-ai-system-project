@@ -1,0 +1,4435 @@
+[
+  {
+    "title": "The One That Got Away",
+    "artist": "Katy Perry",
+    "tags": {
+      "pop": 1.0,
+      "katy perry": 0.42,
+      "female vocalists": 0.26,
+      "love": 0.16,
+      "relax": 0.06,
+      "dance": 0.03,
+      "cool": 0.03,
+      "cute": 0.01,
+      "2011": 0.01,
+      "sad": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "“The One That Got Away“ is a song by American singer-songwriter Katy Perry from her third studio album, Teenage Dream. The song was produced by Dr. Luke and Max Martin, both of whom also co-wrote the song with Perry. The song is a mid-tempo pop ballad about a lost love. It features a reference to the rock band Radiohead, and compares the strength of the relationship to that of Johnny Cash and June Carter Cash. The song was released on September 30, 2011, by Capitol Records as the album's sixth single."
+  },
+  {
+    "title": "no tears left to cry",
+    "artist": "Ariana Grande",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.23,
+      "dance-pop": 0.14,
+      "sweetener": 0.11,
+      "ariana grande": 0.04,
+      "2018": 0.03,
+      "rnb": 0.03,
+      "best of 2018": 0.01,
+      "dance pop": 0.01,
+      "disco": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"no tears left to cry\" is the lead single from Ariana Grande's fourth studio album, Sweetener.\n\nLyrically, the song is about optimism; according to Rolling Stone, it \"celebrates rising above the world's negativity\". Variety noted that the song's chorus contrastingly features Grande alternating between \"lifting her voice, pleadingly, for positivity\" with the lyrics \"Oh, I just want you to come with me / We're on another mentality\", and \"rhythmically\" chanting \"I'm lovin', I’m livin', I'm pickin' it up\" with a \"nearly spoken-word\" vocalization."
+  },
+  {
+    "title": "Beauty and a Beat",
+    "artist": "Justin Bieber",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.45,
+      "justin bieber": 0.22,
+      "hip-hop": 0.15,
+      "nicki minaj": 0.08,
+      "male vocalists": 0.08,
+      "canadian": 0.05,
+      "electropop": 0.01,
+      "dance pop": 0.01,
+      "rap": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Beauty and a Beat\" is a song by Canadian singer Justin Bieber from his third studio album, Believe. It features Trinidadian rapper Nicki Minaj, who co-wrote it with Savan Kotecha, Max Martin and Zedd. It was also produced by the latter two with a heavy drum machine and \"rushing\" synthesizers. Lyrically, it speaks about Bieber wanting to take his love interest to a club, where they can \"party like it's 3012\". It is the only song from Believe that Bieber did not co-write. The song became the third official single from the album."
+  },
+  {
+    "title": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "tags": {
+      "pop": 1.0,
+      "rnb": 0.46,
+      "bruno mars": 0.24,
+      "10s": 0.19,
+      "2012": 0.08,
+      "male vocalists": 0.05,
+      "american": 0.04,
+      "2010s": 0.01,
+      "cant even express how much i love this song": 0.01,
+      "dance": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Locked Out of Heaven\" is a song by singer-songwriter Bruno Mars released on October 1, 2012 as the lead single to his second album Unorthodox Jukebox. The song was written by Bruno, Philip Lawrence and Ari Levine as The Smeezingtons & produced by Mark Ronson, Jeff Bhasker, Emile Haynie & The Smeezingtons. Locked Out of Heaven is a reggae rock & pop-rock song influenced by new wave & funk, it's lyrics are about the rapturous feelings brought about by a relationship infused with positive emotion as well as euphoria from sex."
+  },
+  {
+    "title": "thank u, next",
+    "artist": "Ariana Grande",
+    "tags": {
+      "pop": 1.0,
+      "rnb": 0.32,
+      "thank u": 0.07,
+      "2010s": 0.07,
+      "pete fracassado": 0.03,
+      "2018": 0.03,
+      "electropop": 0.02,
+      "best of 2018": 0.01,
+      "contemporary rnb": 0.01,
+      "ariana grande": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"thank u, next\" is a song by singer-songwriter Ariana Grande, It was surprised-released on November 3, 2018 as the lead single to her fifth album of the same name, thank u, next. It is also the second to last track on the album. The song was written by Ariana, Victoria Monét & Tayla Parx & produced by Social House & Tommy Brown. On the song, Grande mentions 4 of her exes: Big Sean, Ricky Alvarez, pete davidson & Mac Miller. Thank U Next ranked #12 on Billboard's Year-End list of 2019 & is currently certified 8× Platinum by the RIAA."
+  },
+  {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "tags": {
+      "pop": 1.0,
+      "80s": 0.83,
+      "michael jackson": 0.42,
+      "dance": 0.35,
+      "disco": 0.11,
+      "funk": 0.05,
+      "king of pop": 0.04,
+      "soul": 0.01,
+      "billie jean": 0.01,
+      "rnb": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "“Billie Jean\" is a song by American recording artist Michael Jackson, released by Epic Records on January 2, 1983 as the second single from his sixth studio album, Thriller (1982). It was written and composed by Jackson, and produced by Jackson and Quincy Jones.\n\nThe song's spare, bass-driven arrangement helped pioneer what one critic called \"sleek, post-soul pop music\". It also introduced a more paranoid lyrical style for Jackson, a trademark of his later music."
+  },
+  {
+    "title": "Love You Like a Love Song",
+    "artist": "Selena Gomez & the Scene",
+    "tags": {
+      "pop": 1.0,
+      "love": 0.35,
+      "female vocalists": 0.17,
+      "selena gomez": 0.15,
+      "love at first listen": 0.06,
+      "cute": 0.06,
+      "dance": 0.05,
+      "electropop": 0.01,
+      "teen pop": 0.01,
+      "electronic": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Love You Like a Love Song\" is a song by American band Selena Gomez & the Scene recorded for their third studio album When the Sun Goes Down (2011). It was released as the second single on June 28, 2011, by Hollywood Records. It peaked at #22 on the Billboard Hot 100 and peaked at #1 on the U.S. Billboard Hot Dance Club Play Chart. It is their longest running single on the Hot 100 at 38 weeks. It was also Gomez's longest running single until it was surpassed by \"Calm Down\", her collaboration with Rema in 2023."
+  },
+  {
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "tags": {
+      "pop": 1.0,
+      "80s": 0.79,
+      "michael jackson": 0.36,
+      "dance": 0.28,
+      "rock": 0.12,
+      "king of pop": 0.04,
+      "beat it": 0.03,
+      "funk": 0.01,
+      "male vocalists": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Beat It\" is a song by American singer Michael Jackson from his sixth studio album, Thriller (1982). It was written and composed by Jackson, produced by Quincy Jones, and co-produced by Jackson. Jones encouraged Jackson to include a rock song similar to “My Sharona” on the album. Jackson later said: \"I wanted to write a song, the type of song that I would buy if I were to buy a rock song... And I wanted the children to really enjoy it — the school children as well as the college students.\" It includes a guitar solo by Eddie Van Halen."
+  },
+  {
+    "title": "Last Friday Night (T.G.I.F.)",
+    "artist": "Katy Perry",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.52,
+      "katy perry": 0.28,
+      "female vocalists": 0.26,
+      "fun": 0.11,
+      "party": 0.06,
+      "pop rock": 0.04,
+      "love at first listen": 0.01,
+      "summer": 0.01,
+      "2010": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Last Friday Night (T.G.I.F.)\" is a song by singer Katy Perry released as the fifth single from her second album, Teenage Dream on June 6, 2011. The song was produced by Dr. Luke and Max Martin, who also co-wrote the song with Katy herself and Bonnie McKee. Katy stated that she was inspired to write the track after a night of wild partying and streaking. Katy has revealed that she was inspired to write the track after running naked through a park with her friends."
+  },
+  {
+    "title": "Human Nature",
+    "artist": "Michael Jackson",
+    "tags": {
+      "pop": 1.0,
+      "80s": 0.75,
+      "michael jackson": 0.4,
+      "soul": 0.35,
+      "rnb": 0.09,
+      "king of pop": 0.06,
+      "male vocalists": 0.03,
+      "beautiful": 0.01,
+      "smooth": 0.01,
+      "r&b": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Human Nature\" is a song by American recording artist Michael Jackson. It was written and composed by Steve Porcaro and John Bettis, and produced by Quincy Jones. It is the fifth single from the singer's sixth solo album, Thriller (1982). Initially, Porcaro had recorded a rough demo of the song on a cassette, which was then given to Jones. Enjoying the demo, Jones had the ballad included on the Thriller album. The song was the last selected for the album, removing \"Carousel\" from the final track listing."
+  },
+  {
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.59,
+      "britney spears": 0.3,
+      "female vocalists": 0.26,
+      "sexy": 0.12,
+      "00s": 0.05,
+      "toxic": 0.05,
+      "dance-pop": 0.01,
+      "2003": 0.01,
+      "epic": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Toxic\" is a song by American recording artist Britney Spears from her fourth album \"In the Zone\". It was released on January 12, 2004, by Jive Records as the second single from the album. Co-written and produced by Bloodshy & Avant, the song was initially offered to Kylie Minogue, but she rejected it. Spears has named \"Toxic\" as her favorite song from her career, and originally had to convince her record label to release it as a single. \"Toxic\" is a dance-pop song with influences of electropop and bhangra music"
+  },
+  {
+    "title": "Rock Your Body",
+    "artist": "Justin Timberlake",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.61,
+      "rnb": 0.3,
+      "justin timberlake": 0.24,
+      "hip-hop": 0.07,
+      "00s": 0.06,
+      "sexy": 0.04,
+      "r&b": 0.01,
+      "soul": 0.01,
+      "2003": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Rock Your Body\" is the third single from Justin Timberlake's solo debut album Justified. The song features vocals in the chorus from Vanessa Marquez, she was at that time signed to Star Trak Entertainment. Released on March 17, 2003, the instrumental, like many from the Justified album were intended for Michael Jackson's 2001 album Invincible & contain influences from both Michael Jackson & Stevie Wonder, Michael ended up passing on the beats, claiming they were too generic for the time."
+  },
+  {
+    "title": "Style",
+    "artist": "Taylor Swift",
+    "tags": {
+      "pop": 1.0,
+      "synthpop": 0.58,
+      "taylor swift": 0.23,
+      "love at first listen": 0.23,
+      "1989": 0.09,
+      "pop rock": 0.08,
+      "female vocalists": 0.06,
+      "max martin": 0.02,
+      "funk-pop": 0.01,
+      "2015": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Style\" is a song by American singer-songwriter Taylor Swift and the third single from her fifth studio album, 1989. Swift wrote the song with producers Max Martin, Shellback, and Ali Payami. \"Style\" was released to radio on February 9, 2015, by Big Machine in partnership with Republic Records. An incorporation of pop, funk, disco, and electronic styles, \"Style\" is built on an electric guitar riff, pulsing synthesizers, and dense vocal reverb. The"
+  },
+  {
+    "title": "Mirrors",
+    "artist": "Justin Timberlake",
+    "tags": {
+      "pop": 1.0,
+      "epic": 0.37,
+      "best of 2013": 0.23,
+      "justin timberlake": 0.21,
+      "2013": 0.09,
+      "rnb": 0.06,
+      "love at first listen": 0.05,
+      "r&b": 0.01,
+      "male vocalists": 0.01,
+      "10s": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "“Mirrors“ is a song recorded by American singer-songwriter Justin Timberlake for his third studio album, The 20/20 Experience. First conceived in 2009, the track was inspired by his relationship to Jessica Biel and the marriage of his grandparents. It is an eight-minute-long mid-tempo Pop and R&B ballad. Timberlake wrote and produced the song with Timothy \"Timbaland\" Mosley and Jerome \"J-Roc\" Harmon, with additional writing from James Fauntleroy."
+  },
+  {
+    "title": "Paparazzi",
+    "artist": "Lady Gaga",
+    "tags": {
+      "pop": 1.0,
+      "dance": 0.69,
+      "lady gaga": 0.44,
+      "female vocalists": 0.25,
+      "paparazzi": 0.08,
+      "electronic": 0.06,
+      "electropop": 0.04,
+      "gossip girl": 0.01,
+      "sexy": 0.01,
+      "00s": 0.01
+    },
+    "seed_tags": [
+      "pop"
+    ],
+    "bio": "\"Paparazzi\" is a song by singer Lady Gaga released on July 6, 2009 as the fifth and final single from her debut album The Fame. Gaga wrote and co-produced the song with Rob Fusari. The song portrays Gaga's struggles in her quest for fame, as well as balancing success and love. Musically, it is an uptempo techno-pop and dance-pop ballad whose lyrics describe a stalker following somebody to grab attention and fame. The song identifies Lady Gaga as the protagonist who is a paparazzi in love with a male lead who does not reciprocate the feeling."
+  },
+  {
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "tags": {
+      "rock": 1.0,
+      "alternative": 0.54,
+      "pop": 0.33,
+      "indie": 0.3,
+      "2017": 0.11,
+      "british": 0.11,
+      "soft rock": 0.07,
+      "pop rock": 0.02,
+      "alternative rock": 0.02,
+      "2010s": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Sign of the Times\" is the debut single from British singer-songwriter Harry Styles. Released on 7 April, 2017 the track is his debut as a solo artist since his five-year, five-album releases with One Direction. Styles announced the single release via Twitter on the 30th Anniversary of Prince's \"Sign 'O' the Times\" (1987) and although not stylised, it is said to be in honour of Prince whose 1987 album and its title track are of the same name. As well as Prince"
+  },
+  {
+    "title": "Lover, You Should've Come Over",
+    "artist": "Jeff Buckley",
+    "tags": {
+      "rock": 1.0,
+      "singer-songwriter": 0.92,
+      "beautiful": 0.4,
+      "love": 0.32,
+      "jeff buckley": 0.14,
+      "alternative rock": 0.12,
+      "90s": 0.1,
+      "mellow": 0.03,
+      "alternative": 0.02,
+      "sad": 0.02
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "“Lover, You Should've Come Over“ is track seven on Jeff Buckley's album Grace. It is believed to be a song about the ending of the relationship between Buckley and Rebecca Moore.\n\nThis is believed to be one of his most powerful and diverse efforts, with a jazzy, soulful, and gospel-like tone to the song. In fact, during the song's climax (\"It's Never Over,...\"), you can hear gospel-like backing vocals, which in reality are actually Jeff multi-tracking his own voice."
+  },
+  {
+    "title": "Everlong",
+    "artist": "Foo Fighters",
+    "tags": {
+      "rock": 1.0,
+      "alternative rock": 0.87,
+      "90s": 0.33,
+      "alternative": 0.33,
+      "foo fighters": 0.15,
+      "grunge": 0.09,
+      "post-grunge": 0.07,
+      "hard rock": 0.02,
+      "dave grohl": 0.01,
+      "beautiful": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Everlong\" is the second single from Foo Fighters' second album \"The Colour and the Shape\". It hit #18 in the UK and #3 on the Billboard Modern Rock chart. In 2000, on his first show back from heart surgery, American late night comedian David Letterman introduced the band's performance of the song with \"here's my favorite band, performing my favorite song\".  This appearance made Foo Fighters the first band to perform the same song twice on Letterman's \"The Late Show\" program."
+  },
+  {
+    "title": "Still Into You",
+    "artist": "Paramore",
+    "tags": {
+      "rock": 1.0,
+      "pop": 0.64,
+      "2013": 0.36,
+      "pop rock": 0.32,
+      "kick": 0.16,
+      "catchy": 0.14,
+      "love at first listen": 0.14,
+      "paramore": 0.04,
+      "power pop": 0.04,
+      "new wave": 0.03
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "A very upbeat and happy number off their fourth studio album, Paramore, that seems to wrap up lead singer Hayley Williams and lead singer of band What’s Eating Gilbert/New Found Glory guitarist Chad Gilbert’s relationship. Still into You is the ninth track on the album and the second to be released as a single.\n\nStill Into You peaked at No. 24 on the Billboard Hot 100, at the time the second-highest a Paramore song had ever reached. Hayley talked"
+  },
+  {
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "tags": {
+      "rock": 1.0,
+      "indie rock": 0.92,
+      "indie": 0.6,
+      "alternative": 0.5,
+      "alternative rock": 0.23,
+      "the killers": 0.1,
+      "00s": 0.05,
+      "american": 0.01,
+      "pop": 0.01,
+      "love": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Mr. Brightside\" is the debut single by Las Vegas-based rock band The Killers. The song is featured on the group's debut album Hot Fuss and was written by Brandon Flowers and Dave Keuning.\n\nIt was named \"Song of the Decade\" by UK radio stations Absolute Radio and XFM, and in April 2010 Last.fm revealed that it was the most listened to track since the launch of the online music service, with over 12.2 million plays scrobbled. It held the record until 2020 when BTS broke the record with  \"Boy With Luv\"."
+  },
+  {
+    "title": "The Chain - 2004 Remaster",
+    "artist": "Fleetwood Mac",
+    "tags": {
+      "rock": 1.0,
+      "classic rock": 0.44,
+      "blues rock": 0.07,
+      "soft rock": 0.07,
+      "yacht rock": 0.04,
+      "folk rock": 0.04,
+      "pop": 0.02,
+      "country rock": 0.01,
+      "pop rock": 0.01,
+      "importado_do_spotify": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"The Chain\" is a song by British-American rock band Fleetwood Mac, released on their 1977 album \"Rumours\". It is the only song from the album with writing credits from all five members (Stevie Nicks, Lindsey Buckingham, Christine McVie, John McVie, and Mick Fleetwood).\n\n\"The Chain\" was created from combinations of several previously rejected materials, including solo work by Lindsey Buckingham, Stevie Nicks, and Christine McVie. The song was assembled"
+  },
+  {
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "tags": {
+      "rock": 1.0,
+      "gothic rock": 0.88,
+      "female vocalists": 0.4,
+      "evanescence": 0.39,
+      "gothic": 0.16,
+      "alternative": 0.07,
+      "alternative rock": 0.06,
+      "metal": 0.01,
+      "gothic metal": 0.01,
+      "nu metal": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Bring Me to Life\" is a song by rock band  Evanescence released on January 13, 2003 as the lead single to their debut album, Fallen aswell as it's inclusion in the soundtrack of the 2003 film Daredevil. The song was written by Amy Lee at age 19 about having been desensitized in an abusive relationship and realizing things she had been missing in life. Guitarist Ben Moody and David Hodges share songwriting credits on the song, which includes uncredited vocals from Paul McCoy of 12 Stones."
+  },
+  {
+    "title": "All I Wanted",
+    "artist": "Paramore",
+    "tags": {
+      "rock": 1.0,
+      "alternative rock": 0.79,
+      "paramore": 0.48,
+      "female vocalists": 0.43,
+      "alternative": 0.16,
+      "love at first listen": 0.07,
+      "pop punk": 0.06,
+      "<3": 0.02,
+      "brand new eyes": 0.02,
+      "beautiful": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"All I Wanted\" is the eleventh and final track from Paramore's third album brand new eyes. It was the only song from a main Paramore album to never be performed live until October 24, 2022, at When We Were Young Fest, due to the song's difficult vocal parts, according to Williams.\n\n\"I wish there was an actual story for this song. The whole time we were writing and rehearsing at home, I was in this state where I wouldn’t come out or go out unless it was to write with the guys."
+  },
+  {
+    "title": "Scar Tissue",
+    "artist": "Red Hot Chili Peppers",
+    "tags": {
+      "rock": 1.0,
+      "alternative rock": 0.76,
+      "alternative": 0.4,
+      "funk": 0.32,
+      "red hot chili peppers": 0.15,
+      "funk rock": 0.07,
+      "90s": 0.07,
+      "1999": 0.01,
+      "american": 0.01,
+      "chill": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Scar Tissue\" is the first single from American rock band Red Hot Chili Peppers' seventh studio album, Californication.\n\nIt was the first single to feature the return of guitarist John Frusciante, who left the band in 1992 after the release of their breakthrough album Blood Sugar Sex Magik. He returned to the band for the recording of Californication.\n\nThe song spent 16 consecutive weeks atop the US Billboard Hot Modern Rock Tracks chart as well as 10 weeks atop the Billboard Mainstream Rock Tracks chart"
+  },
+  {
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "tags": {
+      "rock": 1.0,
+      "nu metal": 0.9,
+      "alternative rock": 0.55,
+      "linkin park": 0.46,
+      "alternative": 0.18,
+      "metal": 0.06,
+      "rapcore": 0.05,
+      "alternative metal": 0.01,
+      "hard rock": 0.01,
+      "in the end": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"In the End\" is a song written by Linkin Park from their debut album Hybrid Theory. Its lyrics to the song is mainly based on one person's failure. It is considered symbolic of an ending relationship. However it can also be symbolic of a long-lasting friendship's trust between one another that has gone away. It was originally a poem but was deemed good enough to be a song, it is also considered Linkin Park's signature song. \"In The End\" is also one of Linkin Park's most popular songs and it is always performed in every one of their concerts."
+  },
+  {
+    "title": "Sparks",
+    "artist": "Coldplay",
+    "tags": {
+      "rock": 1.0,
+      "alternative": 0.95,
+      "britpop": 0.38,
+      "coldplay": 0.37,
+      "mellow": 0.17,
+      "alternative rock": 0.12,
+      "british": 0.08,
+      "indie": 0.02,
+      "acoustic": 0.02,
+      "pop": 0.02
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "“Sparks” is an acoustic song by the British rock band Coldplay. It’s the fourth track off of Coldplay’s debut album, \"Parachutes\".\n\nThis acoustic love song is about a person who tries to get someone to remember them again. They go on about their relationship, and how he saw “sparks” of love when they were together."
+  },
+  {
+    "title": "Can't Stop",
+    "artist": "Red Hot Chili Peppers",
+    "tags": {
+      "rock": 1.0,
+      "alternative rock": 0.81,
+      "funk": 0.45,
+      "alternative": 0.35,
+      "red hot chili peppers": 0.13,
+      "funk rock": 0.12,
+      "00s": 0.03,
+      "american": 0.01,
+      "rhcp": 0.01,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Can't Stop\" is a song by American rock band, Red Hot Chili Peppers from their 2002 album, By the Way. It is the third single from the album. Since its release, the song has rarely been left off of a live set.\n\nIt is one of the only tracks on By the Way which revisits the original Chili Peppers method of short, rapped verses, containing fewer amounts of implemented texture. \"Can't Stop\" is unique, however, as it contains melodic and layered guitar and lyrical progressions, which the band's earlier work did not."
+  },
+  {
+    "title": "Faint",
+    "artist": "Linkin Park",
+    "tags": {
+      "nu metal": 1.0,
+      "rock": 0.99,
+      "linkin park": 0.51,
+      "alternative rock": 0.49,
+      "alternative": 0.17,
+      "rapcore": 0.06,
+      "metal": 0.06,
+      "hard rock": 0.01,
+      "american": 0.01,
+      "meteora": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Faint\" is a song by American rock band Linkin Park from their second studio album, Meteora. The song was released as the album's second single on June 9, 2003, and is the seventh track. It entered the top thirty on the majority of the charts it appeared on. On the Hot 100, it peaked at No. 48. The song reached No. 1 on the US Modern Rock Tracks, becoming the band's third number-one hit on the chart. The song would later be featured on the group's mashup EP with Jay-Z"
+  },
+  {
+    "title": "Misery Business",
+    "artist": "Paramore",
+    "tags": {
+      "rock": 1.0,
+      "pop punk": 0.91,
+      "female vocalists": 0.45,
+      "paramore": 0.44,
+      "alternative": 0.22,
+      "alternative rock": 0.1,
+      "emo": 0.05,
+      "punk": 0.02,
+      "punk rock": 0.01,
+      "pop rock": 0.01
+    },
+    "seed_tags": [
+      "rock"
+    ],
+    "bio": "\"Misery Business\" is the first single from Paramore's second album, Riot!. The song's music video was the third of the band's videos to be directed by Shane Drake, and was nominated for the Best Video award at the Kerrang! Awards 2007, but lost to Fall Out Boy's \"This Ain't a Scene, It's an Arms Race\". \"Misery Business\" is also featured on the soundtrack to the EA Sports video game NHL 08 and was used in professional StarCraft's Shinhan Bank Proleague."
+  },
+  {
+    "title": "Will He",
+    "artist": "Joji",
+    "tags": {
+      "lofi": 1.0,
+      "joji": 0.56,
+      "romantic garbage": 0.16,
+      "indie": 0.04,
+      "rnb": 0.02,
+      "depressing": 0.02,
+      "sad": 0.02,
+      "chill": 0.01,
+      "romantic": 0.01,
+      "garbage": 0.01
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": "“Will He” is Joji’s melancholy message to an ex-lover who’s found someone else. It’s the first single from In Tongues, his official debut project under this name. Joji first released a snippet of this song in May 2017 at his Boiler Room performance in Los Angeles. The official music video was released on 88rising on October 18, 2017."
+  },
+  {
+    "title": "Kids",
+    "artist": "Current Joys",
+    "tags": {
+      "indie": 1.0,
+      "rock": 1.0,
+      "instrumental": 0.66,
+      "soundtrack": 0.66,
+      "bedroom indie": 0.33,
+      "lofi": 0.33,
+      "chill": 0.33,
+      "obsession soundtrack": 0.1
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "CAN'T GET OVER YOU (feat. Clams Casino)",
+    "artist": "Joji",
+    "tags": {
+      "rnb": 1.0,
+      "electronic": 0.11,
+      "lofi": 0.07,
+      "lo-fi": 0.07,
+      "gorillaz": 0.04,
+      "alternative hip-hop": 0.04,
+      "alt-pop": 0.04,
+      "funktronica": 0.01,
+      "bedroom pop": 0.01,
+      "alternative rnb": 0.01
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": "“CAN’T GET OVER YOU,” a joint song between singer Joji and frequent A$AP Rocky producer Clams Casino, was unexpectedly released on October 2, 2018 alongside a pre-order for his debut album \"BALLADS 1\". This is also one of two singles that Clams worked on and released that day, the other titled “Gravity” with Plu2o Nash.\n\nThe song, featuring an upbeat tempo, includes Joji exploring love at first sight and its power, making you do foolish things without thought for consequences."
+  },
+  {
+    "title": "Asleep Among Endives",
+    "artist": "Ichiko Aoba",
+    "tags": {
+      "ambient": 1.0,
+      "folk": 1.0,
+      "chamber folk": 0.66,
+      "lofi": 0.16,
+      "indie folk": 0.08,
+      "melancholic": 0.08,
+      "spiritual": 0.08,
+      "mystifying": 0.02,
+      "sedative": 0.02,
+      "japanese folk": 0.02
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "I Was All Over Her",
+    "artist": "Salvia Palth",
+    "tags": {
+      "dream pop": 1.0,
+      "shoegaze": 1.0,
+      "indie pop": 0.07,
+      "mellow": 0.07,
+      "lofi": 0.04,
+      "lo-fi": 0.04,
+      "new zealand": 0.04,
+      "slowcore": 0.01,
+      "dreamy": 0.01,
+      "melancholy": 0.01
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": "The fifth song on the “melanchole” album by Salvia Palth. The song is mostly about loneliness, and attraction to other people caused by it."
+  },
+  {
+    "title": "Juliet",
+    "artist": "Cavetown",
+    "tags": {
+      "indietronica": 1.0,
+      "indie pop": 1.0,
+      "bedroom pop": 0.66,
+      "indie": 0.17,
+      "pop": 0.08,
+      "lofi": 0.08,
+      "electronic": 0.08,
+      "indie folk": 0.03,
+      "chiptune": 0.03,
+      "bitpop": 0.03
+    },
+    "seed_tags": [
+      "lofi"
+    ],
+    "bio": "“Juliet” is the first track of the split EP \"Animal Kingdom: Sandy\", written with artist Simi."
+  },
+  {
+    "title": "Like a Tattoo",
+    "artist": "Sade",
+    "tags": {
+      "soul": 1.0,
+      "jazz": 0.7,
+      "sade": 0.44,
+      "female vocalists": 0.44,
+      "chillout": 0.13,
+      "pop": 0.04,
+      "chill": 0.04,
+      "80s": 0.01,
+      "female vocalist": 0.01,
+      "-melancholic-": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "Like a Tattoo appears as the fourth track on Sade's Love Deluxe, the band's fourth studio album, released on October 26, 1992, in the United States through Epic Records (with the UK release following on November 1, 1992). The album arrived after a four-year hiatus following 1988's Stronger Than Pride, and was \"gladly received by a receptive audience the world over.\"\n\nLike a Tattoo was written by Sade Adu, Andrew Hale, and Stuart Matthewman—the band's core songwriting trio—with Sade serving as arranger and producer."
+  },
+  {
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "tags": {
+      "soul": 1.0,
+      "jazz": 0.65,
+      "female vocalists": 0.41,
+      "british": 0.26,
+      "amy winehouse": 0.12,
+      "pop": 0.04,
+      "blues": 0.03,
+      "singer-songwriter": 0.01,
+      "00s": 0.01,
+      "sad": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "\"Back to Black\" is a reflective track about the break up of a relationship and the emotions that follow. The song focuses on the idea of going back to a previous state after a significant change, in this case, the end of a relationship. The protagonist is regretful and heartbroken that things have ended, but has accepted the situation and is now looking to the future. The lyrics describe how they love the person they were with, but also acknowledges that they are both going separate ways"
+  },
+  {
+    "title": "I Fall in Love Too Easily",
+    "artist": "Chet Baker",
+    "tags": {
+      "jazz": 1.0,
+      "vocal jazz": 0.3,
+      "trumpet": 0.16,
+      "cool jazz": 0.15,
+      "love": 0.05,
+      "chet baker": 0.04,
+      "smooth jazz": 0.02,
+      "jazz vocal": 0.01,
+      "easy listening": 0.01,
+      "female vocalists": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "Chet Baker’s beautiful rendition of the 1944 song originally sung by Frank Sinatra and composed by Jule Styne with lyrics by Sammy Cahn. This song appears on his classic vocal debut album ‘Chet Baker Sings’. “I Fall In Love Too Easily” has since become a jazz standard, with Chet’s rendition being one of the most revered."
+  },
+  {
+    "title": "Paradise",
+    "artist": "Sade",
+    "tags": {
+      "soul": 1.0,
+      "jazz": 0.71,
+      "female vocalists": 0.38,
+      "sade": 0.27,
+      "chillout": 0.11,
+      "80s": 0.08,
+      "easy listening": 0.05,
+      "smooth jazz": 0.02,
+      "chill": 0.01,
+      "funk": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "\"Paradise\" is a song by English band Sade from their third studio album Stronger Than Pride. Released in May 1988, it is Sade's most successful track on the US Billboard Hot R&B chart, peaking at number 1 for one week. \"Paradise\" reached number 16 on the US Billboard Hot 100."
+  },
+  {
+    "title": "My Way",
+    "artist": "Frank Sinatra",
+    "tags": {
+      "jazz": 1.0,
+      "oldies": 0.75,
+      "frank sinatra": 0.41,
+      "swing": 0.38,
+      "easy listening": 0.16,
+      "my way": 0.05,
+      "60s": 0.05,
+      "male vocalists": 0.01,
+      "vocal jazz": 0.01,
+      "classic": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "One of Sinatra’s most well-known songs, “My Way” is considered an all time classic. It holds the record for the most time spent in the UK top 40 singles chart at a massive 75 weeks and was also successful in the US, peaking at #27 in May 1969, and Belgium where it reached #19.\n\nIt has been covered by everyone from Elvis Presley to The Sex Pistols.\n\nDespite its success, according to his daughter Tina, Sinatra hated the song:\n\nHe always thought that song was self-serving and self-indulgent."
+  },
+  {
+    "title": "That's Life",
+    "artist": "Frank Sinatra",
+    "tags": {
+      "jazz": 1.0,
+      "swing": 0.72,
+      "oldies": 0.33,
+      "frank sinatra": 0.32,
+      "easy listening": 0.12,
+      "60s": 0.08,
+      "crooner": 0.04,
+      "life": 0.01,
+      "male vocalists": 0.01,
+      "crooners": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "\"That's Life\" peaked at #1 on the U.S. Billboard Easy Listening Chart in the Winter of 1966. It was used multiple times in the 2019 psychological thriller movie \"Joker\", loosely based on the character from DC Comics."
+  },
+  {
+    "title": "Feeling Good",
+    "artist": "Michael Bublé",
+    "tags": {
+      "jazz": 1.0,
+      "swing": 0.62,
+      "michael buble": 0.27,
+      "easy listening": 0.22,
+      "vocal jazz": 0.1,
+      "male vocalists": 0.05,
+      "sexy": 0.04,
+      "cover": 0.01,
+      "pop": 0.01,
+      "big band": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "tags": {
+      "jazz": 1.0,
+      "female vocalists": 0.69,
+      "blues": 0.3,
+      "norah jones": 0.27,
+      "mellow": 0.11,
+      "vocal jazz": 0.04,
+      "easy listening": 0.04,
+      "piano": 0.01,
+      "pop": 0.01,
+      "soul": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "\"Don't Know Why\" is a song written by Jesse Harris and originally appears on his 1999 album, Jesse Harris & the Ferdinandos. It was the second single by Norah Jones from her breakthrough 2002 album Come Away with Me. Although Jones's version only peaked at number thirty on the U.S. Billboard Hot 100, it was a critical success for her that helped established her as a respected new artist, and subsequently her album sold extremely well. The single went on to win three Grammy Awards in 2003 for \"Record of the Year\""
+  },
+  {
+    "title": "Just The Two Of Us",
+    "artist": "Grover Washington, Jr.",
+    "tags": {
+      "smooth jazz": 1.0,
+      "jazz": 0.92,
+      "soul": 0.27,
+      "saxophone": 0.21,
+      "love songs": 0.07,
+      "love": 0.05,
+      "classic": 0.04,
+      "80s": 0.01,
+      "sax jazz": 0.01,
+      "grover washington jr": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "The Other Woman",
+    "artist": "Lana Del Rey",
+    "tags": {
+      "cover": 1.0,
+      "jazz": 0.71,
+      "blues": 0.39,
+      "alternative": 0.31,
+      "indie": 0.1,
+      "chamber pop": 0.03,
+      "nina simone": 0.02,
+      "lana del rey": 0.01,
+      "female vocalists": 0.01,
+      "psychedelic": 0.01
+    },
+    "seed_tags": [
+      "blues",
+      "jazz"
+    ],
+    "bio": "\"The Other Woman\" is a song by American singer Nina Simone, covered by Lana Del Rey.\n\nThe song is about a woman in a relationship with a man who also has another relationship - with another woman who, in contrast to the song's narrator, always looks perfect, encapsulated in her beauty and caring for her own needs. The \"other woman\" is a representation of unattainable perfection, and the narrator is unable to compete with her or understand why her partner chose the \"other woman\" in the first place."
+  },
+  {
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "tags": {
+      "jazz": 1.0,
+      "oldies": 0.5,
+      "blues": 0.32,
+      "louis armstrong": 0.28,
+      "swing": 0.09,
+      "60s": 0.05,
+      "beautiful": 0.03,
+      "easy listening": 0.01,
+      "male vocalists": 0.01,
+      "mellow": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "What a Wonderful World stands as one of Louis Armstrong's most iconic and beloved contributions to music history. Released in 1967, this masterpiece was crafted by Bob Thiele (under the pseudonym George Douglas) and George David Weiss. Initially, the song faced resistance from ABC Records president Larry Newton, who tried to halt its recording session. Despite this opposition, producer Bob Thiele persisted, believing in the song's potential to address the social climate of the 1960s."
+  },
+  {
+    "title": "Sway",
+    "artist": "Michael Bublé",
+    "tags": {
+      "jazz": 1.0,
+      "swing": 0.89,
+      "michael buble": 0.25,
+      "cover": 0.19,
+      "love": 0.09,
+      "easy listening": 0.03,
+      "pop": 0.03,
+      "male vocalists": 0.01,
+      "sexy": 0.01,
+      "smooth": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "You Know I'm No Good",
+    "artist": "Amy Winehouse",
+    "tags": {
+      "soul": 1.0,
+      "jazz": 0.7,
+      "female vocalists": 0.4,
+      "amy winehouse": 0.25,
+      "british": 0.12,
+      "pop": 0.05,
+      "blues": 0.03,
+      "00s": 0.01,
+      "singer-songwriter": 0.01,
+      "sexy": 0.01
+    },
+    "seed_tags": [
+      "jazz"
+    ],
+    "bio": "\"You Know I'm No Good\" tells the story of a woman who is in a relationship that is based on cheating and dishonesty. The narrator is knowingly unfaithful to her partner, and admits to herself that she is trouble and is no good. She tries to reunite with her partner, yet ultimately accepts her downfall is due to her own actions. The song expresses the inner guilt and turmoil of the narrator, who acknowledges that she is ultimately responsible for her own bad decisions."
+  },
+  {
+    "title": "Flashing Lights",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.61,
+      "hip hop": 0.4,
+      "kanye west": 0.33,
+      "rnb": 0.15,
+      "pop rap": 0.08,
+      "00s": 0.07,
+      "electronic": 0.02,
+      "2007": 0.01,
+      "electropop": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Flashing Lights\" is a song by American rapper Kanye West from his third studio album, Graduation (2007). The song features a guest appearance from R&B singer Dwele and additional vocals from Australian singer Connie Mitchell. West co-wrote and co-produced the song with Eric Hudson, who had completed the production before the duo added a live string section in 2007. It was released to US rhythmic contemporary radio as the album's fourth single on November 20, 2007, by Roc-A-Fella Records and Def Jam Recordings."
+  },
+  {
+    "title": "Heartbeat",
+    "artist": "Childish Gambino",
+    "tags": {
+      "hip-hop": 1.0,
+      "pop": 0.73,
+      "rap": 0.36,
+      "love hurts": 0.22,
+      "dance": 0.05,
+      "electronic": 0.05,
+      "rnb": 0.04,
+      "hip house": 0.01,
+      "songs about the opposite sex": 0.01,
+      "relationships": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Heartbeat\" is a song about \"the one,\" and the feelings felt by not being able to have or be with them. It expresses the complicated emotions that can occur when you’re sleeping with people you don’t love and are still messing around with the ones you do."
+  },
+  {
+    "title": "Ms. Jackson",
+    "artist": "OutKast",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.61,
+      "hip hop": 0.31,
+      "outkast": 0.25,
+      "pop": 0.08,
+      "00s": 0.08,
+      "funk": 0.07,
+      "soul": 0.01,
+      "dirty south": 0.01,
+      "alternative rap": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "“Ms. Jackson“ is a song by OutKast and the second single from their fourth album Stankonia. It topped the U.S. charts for the week of February 17, 2001, and won a 2002 Grammy Award for Best Rap Performance by a Duo or Group. It also reached number one in Germany and number two in the United Kingdom, held from the top spot by Atomic Kitten's “Whole Again“.\n\nThe titular “Ms. Jackson“ is the real-life mother of Erykah Badu, André 3000's ex-girlfriend and the mother of his son Seven."
+  },
+  {
+    "title": "Swimming Pools (Drank)",
+    "artist": "Kendrick Lamar",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.71,
+      "hip hop": 0.28,
+      "drank": 0.07,
+      "west coast rap": 0.03,
+      "10s": 0.02,
+      "2012": 0.02,
+      "kendrick lamar": 0.01,
+      "chill": 0.01,
+      "conscious hip hop": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Swimming Pools (Drank)\" is a song by American hip-hop recording artist Kendrick Lamar. It was released on July 31, 2012 as the lead single from his major-label debut studio album \"good kid, m.A.A.d city\" by Top Dawg, Aftermath and Interscope. The song was written by Lamar and Tyler \"T-Minus\" Williams, the latter of whom also produced the song. The song, mixed by Dr. Dre and Top Dawg's engineer Derek \"MixedbyAli\" Ali, propelled Lamar to mainstream popularity."
+  },
+  {
+    "title": "All Falls Down",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "kanye west": 0.68,
+      "rap": 0.42,
+      "hip hop": 0.37,
+      "2004": 0.06,
+      "pop rap": 0.05,
+      "rnb": 0.02,
+      "melodic": 0.01,
+      "00s": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"All Falls Down\" is a song by rapper Kanye West featuring singer Syleena Johnson, it released on March 8, 2004 as the third single to Kanye's debut album, The College Dropout. It is a self-reflection of Kanye's personal battle with consumerism. Written & produced by Kanye, the song is a hip-hop and conscious hip-hop track, and contains an interpolation of Lauryn Hill's \"Mystery of Iniquity\" from her live album MTV Unplugged No. 2.0; Lauryn is credited as a composer."
+  },
+  {
+    "title": "Touch the Sky",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.64,
+      "kanye west": 0.27,
+      "hip hop": 0.2,
+      "summer": 0.04,
+      "lupe fiasco": 0.04,
+      "2005": 0.03,
+      "00s": 0.01,
+      "pop rap": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Touch the Sky\" is a song recorded by American rapper Kanye West for his second studio album, Late Registration (2005). The song features Lupe Fiasco on his career debut. It was produced by Just Blaze, standing as the album's only track to not include production from West. The song was released in the United Kingdom as a digital EP through Roc-A-Fella and Def Jam on January 1, 2006. On February 14, the aforementioned labels serviced the song to US mainstream radio stations as the album's fourth single."
+  },
+  {
+    "title": "I Wonder",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.78,
+      "kanye west": 0.48,
+      "hip hop": 0.33,
+      "rnb": 0.13,
+      "ive been waitin for this my whole life": 0.04,
+      "pop rap": 0.03,
+      "2007": 0.01,
+      "you say i think im never wrong": 0.01,
+      "chicago": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "Revered among fans, “I Wonder” is an emotional anthem that deals with the theme of finding one’s dreams.\n\nThis song is largely inspired by U2’s “City of Blinding Lights,” which the band often performed at live shows to much applause. Kanye went on U2’s The Vertigo Tour as a supporting act in 2006, and after witnessing the praise they received when opening concerts, he sought to achieve “stadium status” through anthemic music.\n\nThe soulful piano and vocals were sampled from Labi Siffre’s 1972 track “My Song"
+  },
+  {
+    "title": "Fashion Killa",
+    "artist": "A$AP Rocky",
+    "tags": {
+      "rap": 1.0,
+      "hip-hop": 1.0,
+      "cloud rap": 0.35,
+      "east coast hip-hop": 0.14,
+      "trap": 0.04,
+      "asap rocky": 0.02,
+      "best shit ever existing in the whole world makes me vomit over my daddys pussy while i listen to the popes earcream following the dark lord to my grandmummies treassure in an iland of dicksucking faggot frogs having silver eyebrows": 0.02,
+      "underground hip-hop": 0.01,
+      "wave": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "With countless references to style and fashion, this track illustrates that Rocky’s not only on top of the fashion game, but also paints a picture of how he wants his perfect girl to dress – and more importantly, in what brands.\n\nThroughout both verses in Fashion Killa, Rocky names twenty-seven high fashion brands.\n\n“Fashion Killa,” was certified gold by the RIAA on October 29th, 2018."
+  },
+  {
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.61,
+      "kanye west": 0.4,
+      "dance": 0.27,
+      "hip hop": 0.13,
+      "electronic": 0.09,
+      "daft punk": 0.05,
+      "stronger": 0.02,
+      "rnb": 0.01,
+      "00s": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Stronger\" is a song by rapper Kanye West, it released on July 31, 2007 as the second single to his third album, Graduation. Stronger features a prominent sample of French house music duo Daft Punk's Harder, Better, Faster, Stronger (2001), who received songwriter credits (along with original Edwin Birdsong's \"Cola Bottle Baby\", who Daft Punk themselves sampled & had their costumes appear in the music video. Stronger ranked at #27 on Billboard's Year-End list of 2007 & is currently certified 14× Platinum by the RIAA"
+  },
+  {
+    "title": "Homecoming",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.72,
+      "kanye west": 0.48,
+      "hip hop": 0.32,
+      "chris martin": 0.08,
+      "chicago": 0.05,
+      "pop rap": 0.04,
+      "2007": 0.01,
+      "piano": 0.01,
+      "00s": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "“Homecoming” by Kanye West featuring Chris Martin is about Kanye’s relationship with his hometown, Chicago. In the lyrics, he personifies the city as a woman named “Wendy,” a reference to Chicago’s nickname, the “Windy City.” The song describes his early life growing up there, how the city influenced his identity and music, and how he eventually left to pursue fame and success. As he becomes more successful, he reflects on feeling distant from his roots and wonders whether the city still remembers or accepts him."
+  },
+  {
+    "title": "Kiss Me Thru The Phone",
+    "artist": "Soulja Boy",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.56,
+      "soulja boy": 0.35,
+      "r&b": 0.21,
+      "kiss me thru the phone": 0.1,
+      "2008": 0.05,
+      "hip hop": 0.02,
+      "rnb": 0.01,
+      "guilty pleasures": 0.01,
+      "love": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Kiss Me Thru The Phone\" is a song by rapper Soulja Boy featuring singer Sammie. Written by the former alongside David Siegel and producer Jim Jonsin, it was released on November 26, 2008 as the second single from his 2008 album, iSouljaBoyTellem. In the song, Soulja Boy & Sammie describe their lust for a certain woman, whom they cannot be with at this moment, so they call her to \"kiss [him] through the phone\". Soulja Boy employs various literary techniques and uses extreme amounts of lyrical flair to get his point across."
+  },
+  {
+    "title": "Trap Queen",
+    "artist": "Fetty Wap",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.25,
+      "trap": 0.16,
+      "dope shit": 0.13,
+      "fetty wap": 0.05,
+      "2015": 0.05,
+      "pop rap": 0.03,
+      "futuristic swag": 0.01,
+      "rappers that sing": 0.01,
+      "favorites 2015": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Trap Queen\" is a song by rapper & singer Fetty Wap, it was first released independently on April 22, 2014 following it's online premier the month before in March 2014 before it was re-released on December 15, 2014 as the debut & lead single to his self-titled debut album, Fetty Wap. Trap Queen is also included to his Up Next mixtape uploaded to his Soundcloud account. He sold the mixtape in his hometown Paterson, NJ & it got popular in his hometown."
+  },
+  {
+    "title": "Gold Digger",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.65,
+      "kanye west": 0.34,
+      "hip hop": 0.22,
+      "pop": 0.08,
+      "00s": 0.06,
+      "2005": 0.04,
+      "jamie foxx": 0.01,
+      "dance": 0.01,
+      "pop rap": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Gold Digger\" is a song by rapper & producer Kanye West featuring singer & actor Jamie Foxx, it released on July 5, 2005 as the second single to Kanye's sophomore album, Late Registration. The song includes additional vocals from Plain Pat & Don C. Kanye created the beat in Atlanta around 2004. He and Jon Brion produced the song. It was originally set to be recorded for Shawnna's debut album, Worth Tha Weight (2004), but the song was later passed on to Kanye."
+  },
+  {
+    "title": "Meet Me Halfway",
+    "artist": "Black Eyed Peas",
+    "tags": {
+      "pop": 1.0,
+      "hip-hop": 0.9,
+      "black eyed peas": 0.53,
+      "dance": 0.3,
+      "rap": 0.14,
+      "personal": 0.1,
+      "i wish i could make a video for this": 0.08,
+      "dance all night": 0.02,
+      "i can imagine that song in a movie": 0.02,
+      "love": 0.02
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Meet Me Halfway\" is the third single from the Black Eyed Peas' fifth studio album, The E.N.D. (2009) released on September 22, 2009, the song peaked at #7 on the US Billboard Hot 100 in November 2009, adding on to their string of successful singles following on from the mega chart-toppers 'Boom Boom Pow' & 'I Gotta Feeling' earlier that year, the 3 songs successively overlapped in the top 10, giving the group 30 consecutive weeks with a top 10 hit. It topped the charts of Australia, Germany, Romania, Mexico, and the United Kingdom."
+  },
+  {
+    "title": "Pursuit of Happiness (Nightmare)",
+    "artist": "Kid Cudi",
+    "tags": {
+      "hip-hop": 1.0,
+      "hip hop": 0.5,
+      "rap": 0.27,
+      "pop": 0.21,
+      "kid cudi": 0.08,
+      "pop rap": 0.04,
+      "electropop": 0.04,
+      "luved": 0.01,
+      "neo-psychedelia": 0.01,
+      "electronic": 0.01
+    },
+    "seed_tags": [
+      "hip-hop"
+    ],
+    "bio": "\"Pursuit of Happiness (Nightmare)\" is a song by rapper & singer Kid Cudi featuring electronic rock duo Ratatat & neo-psychedelic pop-rock duo MGMT. It was released on January 25, 2010 as the third single from Cudi's debut album, Man on the Moon: The End of Day. Thought it only reached #59 on the Billboard Hot 100, achieved on it's debut on the week of October 3, 2009, it is currently certified 12× Platinum by the RIAA, making it eligible for Diamond status."
+  },
+  {
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "tags": {
+      "edm": 1.0,
+      "electronic": 0.68,
+      "dance": 0.27,
+      "pop": 0.2,
+      "norwegian": 0.04,
+      "house": 0.02,
+      "electro house": 0.02,
+      "german number one": 0.01,
+      "bbc radio1 playlist 2016": 0.01,
+      "2015": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"Faded\" is a 2015 song by Norwegian EDM artist Alan Walker originating from Bergen, Norway. The song features the vocals of the female singer Iselin Solheim.\n\nWalker had launched it originally as an instrumental he titled \"Fade\" in 2014, and seeing its appeal, he revamped it with added lyrics and seeking a vocalized version of \"Fade\" performed by Solheim and the song retitled as \"Faded\".\n\n\"Faded\" became a great commercial success in December 2015"
+  },
+  {
+    "title": "Solo (feat. Demi Lovato)",
+    "artist": "Clean Bandit",
+    "tags": {
+      "edm": 1.0,
+      "clean bandit": 1.0,
+      "demi lovato": 0.4,
+      "dance": 0.4,
+      "pop": 0.15,
+      "demi": 0.07,
+      "electronic": 0.04,
+      "bandit": 0.01,
+      "lovato": 0.01,
+      "2018": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"Solo\" is a song by British electronic music band Clean Bandit featuring vocals from Demi Lovato, released on May 18, 2018. On May 14, Clean Bandit tweeted a nine seconds video of the instrumental part of the song. On May 16, they did again with an eleven seconds video but now including Demi's vocals."
+  },
+  {
+    "title": "Shelter",
+    "artist": "Porter Robinson",
+    "tags": {
+      "electropop": 1.0,
+      "edm": 1.0,
+      "synthpop": 0.37,
+      "electronic": 0.26,
+      "pop": 0.05,
+      "future bass": 0.02,
+      "dance": 0.02,
+      "vocal chops": 0.01,
+      "melodic bass": 0.01,
+      "vocal": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "After a long-standing friendship and both following similar career paths, Porter Robinson and Madeon release a highly-anticipated collaboration only one day before Porter’s debut album Worlds turns two years old. A North American autumn tour named after the track was also announced the same day.\n\nIn a Billboard article following the release of “Shelter”, Porter Robinson revealed that:\n\nI see enthusiasm and inspiration as the most important currency you can have when you’re making music."
+  },
+  {
+    "title": "Waste It On Me (feat. BTS)",
+    "artist": "Steve Aoki",
+    "tags": {
+      "edm": 1.0,
+      "dance": 0.77,
+      "pop": 0.37,
+      "electronic": 0.37,
+      "rhythm": 0.05,
+      "bts-pop": 0.05,
+      "rap": 0.02,
+      "k-pop": 0.01,
+      "bts": 0.01,
+      "house": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "International DJ Steve Aoki teams up again with Korean group BTS for this EDM song that will be part of his upcoming album, Neon Future III,  set for release on November 9th.\n\nAfter two previous collaborations, the RIAA certified gold single “Mic Drop (Remix)” with Desiigner, a remake of their Love Yourself: Her track, and their B-side “The Truth Untold” from their No. 1 album Love Yourself: Tear that were mainly in korean language, this is BTS' first song completely in English."
+  },
+  {
+    "title": "The Middle",
+    "artist": "Zedd",
+    "tags": {
+      "pop": 1.0,
+      "edm": 1.0,
+      "dance": 0.46,
+      "electronic": 0.16,
+      "2010s": 0.08,
+      "2018": 0.08,
+      "grey": 0.04,
+      "future bass": 0.01,
+      "zedd": 0.01,
+      "dance pop": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"The Middle\" is a song by DJ & record producer Zedd, singer Maren Morris & duo Grey. It was written by Zedd & Grey alongside The Monsters and the Strangerz & Sarah Aarons with production handled by the former 3. It was released as a standalone single on January 23, 2018. The Middle was nominated for Record of the Year, Song of the Year, and Best Pop Duo/Group Performance at the 61st Grammy Awards. The Middle ranked at #8 on Billboard's Year-End list of 2018 & is currently certified 6× Platinum by the RIAA."
+  },
+  {
+    "title": "This Is What You Came For",
+    "artist": "Calvin Harris",
+    "tags": {
+      "edm": 1.0,
+      "house": 1.0,
+      "taylor swift": 0.29,
+      "rihanna": 0.29,
+      "2016": 0.15,
+      "dance": 0.04,
+      "electronic": 0.04,
+      "beats made for dancing": 0.01,
+      "eletronic": 0.01,
+      "melodic part writing": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"This Is What You Came For\" is a song by Scottish DJ Calvin Harris, featuring Barbadian singer Rihanna. The song was released on 29 April 2016. The song was written by Taylor Swift and Harris.\n\nThe house-influenced track was a commercial success, debuting at number nine on the Billboard Hot 100, becoming Rihanna's 28th top 10 hit in the country and Harris' fourth. In the United Kingdom, \"This Is What You Came For\" debuted at number two on the national singles chart and has also reached top 10 positions in Australia"
+  },
+  {
+    "title": "JUMP",
+    "artist": "BLACKPINK",
+    "tags": {
+      "techno": 1.0,
+      "electronic": 1.0,
+      "edm": 0.66,
+      "dance": 0.42,
+      "soty": 0.21,
+      "k-pop": 0.12,
+      "hardstyle": 0.12,
+      "club": 0.02,
+      "dance-pop": 0.02,
+      "hypertechno": 0.02
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "“뛰어 (JUMP)” is the 2025 comeback track by BLACKPINK, marking the group's first official group release since 2022's BORN PINK era.\n\nIt was released as a digital single on July 11, 2025, just a day before the first show of DEADLINE world tour in Los Angeles. However, it was performed at the DEADLINE world tour in Goyang on July 5-6, 2025. It was released through YG Entertainment in a new distribution partnership with the Orchard, instead of the group's previous distributor Interscope Records."
+  },
+  {
+    "title": "Break Free",
+    "artist": "Ariana Grande",
+    "tags": {
+      "pop": 1.0,
+      "electropop": 0.7,
+      "2014": 0.43,
+      "dance": 0.33,
+      "edm": 0.13,
+      "zedd": 0.06,
+      "ariana grande": 0.04,
+      "female vocalists": 0.01,
+      "electro house": 0.01,
+      "dance-pop": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"Break Free\" is a song is a song by singer-songwriter Ariana Grande, featuring German DJ & producer Zedd. It was released on July 2, 2014 as the second single from Ariana's sophomore album, My Everything. Musically, the song explores EDM & electro-pop genres, a musical departure for Ariana, whose discography is primarily composed of a mixture of pop, funk & R&B. Break Free ranked at #37 on Billboard's Year-End list of 2014 & is currently certified 5× Platinum by the RIAA."
+  },
+  {
+    "title": "Happier",
+    "artist": "Marshmello",
+    "tags": {
+      "edm": 1.0,
+      "upbeat": 0.44,
+      "bastille": 0.29,
+      "dance pop": 0.29,
+      "marshmello": 0.15,
+      "electropop": 0.04,
+      "electronic": 0.04,
+      "d minor": 0.01,
+      "electronica roots": 0.01,
+      "clear pronunciation": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Come & Go (with Marshmello)",
+    "artist": "Juice WRLD",
+    "tags": {
+      "pop punk": 1.0,
+      "edm": 1.0,
+      "trap": 0.37,
+      "emo rap": 0.37,
+      "marshmello": 0.19,
+      "rock": 0.08,
+      "rap": 0.08,
+      "electronic": 0.03,
+      "extensive vamping": 0.01,
+      "power pop": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "“Come & Go” is the fourth promotional single from Juice WRLD’s posthumous studio album \"Legends Never Die\". On the Marshmello-produced beat, Juice contrasts much of music and focuses on the positive side of his love and relationships.\n\nThe track was first previewed via Juice’s Twitter on November 30, 2018. The video was captioned “Off my chest,” leading people to incorrectly speculate that was the title of the song. An early version of the track was leaked on August 18"
+  },
+  {
+    "title": "Alone",
+    "artist": "Alan Walker",
+    "tags": {
+      "edm": 1.0,
+      "dance": 1.0,
+      "house": 0.42,
+      "electronic": 0.42,
+      "electro house": 0.21,
+      "electropop": 0.12,
+      "pop": 0.05,
+      "norwegian": 0.02,
+      "festival progressive house": 0.02,
+      "song": 0.02
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"Alone\" is a song by Norwegian record producer and DJ Alan Walker, which incorporates uncredited vocals provided by Swedish singer Noonie Bao. It was released commercially for digital download on 2 December 2016. \n\nFollowing the release of \"Alone\", two sequels to the song were released: \"Alone, Pt. II\" (2019), which features American singer Ava Max and \"Better Off (Alone, Pt. III)\" (2023), which is a collaboration with Dutch electronic music group Dash Berlin and British YouTuber Vikram Barn, better known as Vikkstar."
+  },
+  {
+    "title": "Scared to Be Lonely",
+    "artist": "Martin Garrix",
+    "tags": {
+      "future bass": 1.0,
+      "edm": 0.64,
+      "house": 0.11,
+      "electronic": 0.11,
+      "dua lipa": 0.05,
+      "dance": 0.05,
+      "electro house": 0.05,
+      "radio friendly stylings": 0.01,
+      "electropop": 0.01,
+      "vocal": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "\"Scared to Be Lonely\" is a song recorded by Dutch DJ Martin Garrix and British singer Dua Lipa. It was released on 27 January 2017. Garrix premiered the song at the AVA Festival 2017 in Myanmar in January for New Year."
+  },
+  {
+    "title": "I Did Something Bad",
+    "artist": "Taylor Swift",
+    "tags": {
+      "pop": 1.0,
+      "dubstep": 0.3,
+      "edm": 0.2,
+      "electropop": 0.14,
+      "taylor swift": 0.07,
+      "electro-trap": 0.04,
+      "grunge": 0.04,
+      "dance-pop": 0.01,
+      "love at first listen": 0.01,
+      "electronic": 0.01
+    },
+    "seed_tags": [
+      "edm"
+    ],
+    "bio": "“I Did Something Bad” explores Swift’s new darker trap sound in the reputation era as it drifts away from her previous record, 1989. Like 2014’s “Blank Space,” “I Did Something Bad” plays on the media and public’s perception of Taylor, with her singing as the character they portray her as.\n\nThe song was initially teased with the lyric “they’re burning all the witches” in the music video for “…Ready For It?” on a set piece."
+  },
+  {
+    "title": "Gymnopédie No. 1",
+    "artist": "Erik Satie",
+    "tags": {
+      "classical": 1.0,
+      "piano": 0.73,
+      "instrumental": 0.07,
+      "ambient": 0.05,
+      "impressionism": 0.02,
+      "minimalism": 0.01,
+      "minimal ambient": 0.01,
+      "contemporary classical": 0.01,
+      "french": 0.01,
+      "calm": 0.01
+    },
+    "seed_tags": [
+      "classical"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "tags": {
+      "folk": 1.0,
+      "indie": 0.9,
+      "australian": 0.37,
+      "indie folk": 0.35,
+      "alternative": 0.16,
+      "2013": 0.09,
+      "pop": 0.07,
+      "indie pop": 0.02,
+      "singer-songwriter": 0.01,
+      "2014": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Riptide\" is a song by Australian singer-songwriter Vance Joy. It was first released as a track on his debut EP \"God Loves You When You're Dancing\", serving as its second single, and is also featured on his debut studio album \"Dream Your Life Away\". The song was written by Joy, who also produced it with drummer Edwin White. The upbeat indie folk song has been lyrically described as a \"coming of age love story\" and is known for its metaphors and pop culture references."
+  },
+  {
+    "title": "Fourth of July",
+    "artist": "Sufjan Stevens",
+    "tags": {
+      "folk": 1.0,
+      "singer-songwriter": 0.36,
+      "ambient pop": 0.16,
+      "indie": 0.16,
+      "indie folk": 0.08,
+      "heartbreaking": 0.05,
+      "2015": 0.05,
+      "we are all gonna die": 0.01,
+      "sad": 0.01,
+      "sufjan stevens": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "This song is a conversation between Sufjan and his mother, Carrie, while she was dying in the hospital. Each stanza alternates between them.\n\nSufjan spoke of this time in an interview:\n\"She had stomach cancer, and it was a quick demise. We flew to see her in the ICU before she died. She was in a lot of pain, and on a lot of drugs, but she was aware. It was so terrifying to encounter death and have to reconcile that, and express love, for someone so unfamiliar. Her death was so devastating to me because of the vacancy within me…"
+  },
+  {
+    "title": "cardigan",
+    "artist": "Taylor Swift",
+    "tags": {
+      "folk pop": 1.0,
+      "folk": 0.91,
+      "chamber pop": 0.6,
+      "singer-songwriter": 0.29,
+      "indie": 0.11,
+      "pop": 0.08,
+      "soft rock": 0.08,
+      "indie rock": 0.02,
+      "alternative": 0.02,
+      "indie folk": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Cardigan\" is a song recorded by American singer-songwriter Taylor Swift. It was released as the lead single for her eighth studio album, Folklore, on July 27, 2020, via Republic Records. Written by Swift and its producer Aaron Dessner, \"Cardigan\" is a folk, soft rock, and indie rock ballad, with a stripped-down arrangement of a piano, drums, and violins.\n\nThe song's lyrics discuss a romance lost in memories, from the perspective of a female narrator named Betty, one of the several fictitious characters narrated in Folklore."
+  },
+  {
+    "title": "seven",
+    "artist": "Taylor Swift",
+    "tags": {
+      "folk": 1.0,
+      "indie pop": 0.2,
+      "pop": 0.07,
+      "chamber pop": 0.07,
+      "indie folk": 0.04,
+      "heartstopper": 0.04,
+      "indie": 0.02,
+      "singer-songwriter": 0.01,
+      "dream pop": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"seven\" is the seventh track from Taylor Swift's eighth studio album, folklore. It was released on July 24, 2020, through Republic Records.\n\nThis song was confirmed on Taylor’s social media accounts on July 23, 2020."
+  },
+  {
+    "title": "exile (feat. Bon Iver)",
+    "artist": "Taylor Swift",
+    "tags": {
+      "folk": 1.0,
+      "indie folk": 0.64,
+      "alternative": 0.24,
+      "pop": 0.11,
+      "chamber pop": 0.05,
+      "2020": 0.05,
+      "ballad": 0.05,
+      "peter": 0.01,
+      "singer-songwriter": 0.01,
+      "indie pop": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"exile\" is a song recorded by Taylor Swift, featuring the American band Bon Iver. As the fourth track on Swift's eighth studio album \"folklore\", it was written by Swift, William Bowery and Justin Vernon, and produced by Aaron Dessner. The song was serviced to alternative radio stations on August 3, 2020, by Republic Records, as the second single from the album. \"exile\" is a gospel-flavored, indie-folk ballad that serves as a duet of unspoken conversation between two former lovers"
+  },
+  {
+    "title": "In the Aeroplane Over the Sea",
+    "artist": "Neutral Milk Hotel",
+    "tags": {
+      "indie": 1.0,
+      "folk": 0.9,
+      "indie rock": 0.43,
+      "beautiful": 0.26,
+      "indie folk": 0.11,
+      "lo-fi": 0.11,
+      "90s": 0.08,
+      "neutral milk hotel": 0.02,
+      "acoustic": 0.02,
+      "alternative": 0.02
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "After reading her diary, Jeff Mangum frequently had nightmares about Anne Frank. \"In the Aeroplane Over the Sea\" embodies Mangum's desire to build a time machine and save Frank from her untimely death."
+  },
+  {
+    "title": "Budapest",
+    "artist": "George Ezra",
+    "tags": {
+      "folk": 1.0,
+      "indie": 0.85,
+      "2014": 0.3,
+      "pop": 0.12,
+      "summer": 0.06,
+      "2010s": 0.03,
+      "singer-songwriter": 0.02,
+      "folk rock": 0.01,
+      "best of 2014": 0.01,
+      "british": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Budapest\" is a song by English singer-songwriter George Ezra, from his debut studio album, Wanted on Voyage (2014). It was released as the album's second single on 13 December 2013 in Italy, and on 13 June 2014 in the United Kingdom. The song was co-written by Ezra with Joel Pott and produced by Cam Blackwood.\n\nEzra told The Daily Telegraph that \"Budapest\" was \"[his] first attempt to write a love song, and it uses the first three guitar chords [he] ever learned."
+  },
+  {
+    "title": "King of Carrot Flowers Pt. 1",
+    "artist": "Neutral Milk Hotel",
+    "tags": {
+      "folk": 1.0,
+      "indie folk": 0.33,
+      "indie rock": 0.05,
+      "acoustic": 0.05,
+      "folk rock": 0.01,
+      "indie": 0.01,
+      "lo-fi": 0.01,
+      "anti-folk": 0.01,
+      "contemporary folk": 0.01,
+      "folk punk": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "The opening track from Neutral Milk Hotel’s sophomore album ”In the Aeroplane Over the Sea”. It is followed by “The King of Carrot Flowers, Pts. Two and Three.”\n\nThe introductory lines portray a youthful imagination, as a child you can pretend to be any character you chose. The ‘tower’ tarot card is representative of an ill omen, foreshadowing the coming verses. Rattlesnakes, relative to Christianity, are viewed as deathly evil so it’s interesting to deem them ‘holy.’"
+  },
+  {
+    "title": "Knockin' on Heaven's Door",
+    "artist": "Bob Dylan",
+    "tags": {
+      "classic rock": 1.0,
+      "folk": 0.9,
+      "rock": 0.44,
+      "singer-songwriter": 0.42,
+      "folk rock": 0.21,
+      "bob dylan": 0.1,
+      "acoustic": 0.08,
+      "70s": 0.02,
+      "american": 0.01,
+      "classic": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Knockin' on Heaven's Door\" is a song by American singer-songwriter Bob Dylan, written for the soundtrack of the 1973 film Pat Garrett and Billy the Kid. Released as a single two months after the film's premiere, it became a worldwide hit, reaching the Top 10 in several countries. The song became one of Dylan's most popular and most covered post-1960s compositions.\nIt reached #12 on the Billboard Hot 100 in 1973.\nIt was ranked #190 in 2004 by Rolling Stone magazine, in their 500 Greatest Songs of All Time and #192 in 2010."
+  },
+  {
+    "title": "Ho Hey",
+    "artist": "The Lumineers",
+    "tags": {
+      "indie": 1.0,
+      "folk": 0.96,
+      "alternative": 0.36,
+      "folk rock": 0.31,
+      "love": 0.12,
+      "indie folk": 0.1,
+      "pop": 0.04,
+      "the lumineers": 0.01,
+      "2012": 0.01,
+      "2010s": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Ho Hey\" is a song by American folk rock band The Lumineers. It was released in 2012 as the lead single from their debut self-titled studio album. The music video was also released on March 11, 2012. \"Ho Hey\" has reached number 3 on the Billboard Hot 100 chart, becoming their first single to do so, as well as their first Top 5 single. It is also their first single to reach Platinum status in the US.\n\nPrior to the single's release, the song was featured on a television commercial for Bing on June 1, 2012."
+  },
+  {
+    "title": "To All of You",
+    "artist": "Syd Matters",
+    "tags": {
+      "folk": 1.0,
+      "life is strange": 0.91,
+      "indie": 0.49,
+      "the oc": 0.29,
+      "singer-songwriter": 0.08,
+      "soundtrack": 0.03,
+      "ambient": 0.01,
+      "tele talk": 0.01,
+      "acoustic": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "tags": {
+      "folk": 1.0,
+      "acoustic": 0.94,
+      "british": 0.37,
+      "2012": 0.18,
+      "let her go": 0.08,
+      "pop": 0.06,
+      "singer-songwriter": 0.03,
+      "male vocalists": 0.01,
+      "passenger": 0.01,
+      "2010s": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Let Her Go\" is a song by singer-songwriter Passenger. It was recorded at Sydney's Linear Recording and co-produced by Passenger (as Mike Rosenberg) and Chris Vallejo. The recording features Australian musicians Stu Larsen, Georgia Mooney, Stu Hunter, Cameron Undy, and Glenn Wilson. Let Her Go was released on July 24, 2012 as the second single from Passenger's fourth album, All the Little Lights.\n\nThe song became a sleeper hit, achieving international success and topping the charts in many countries around the world."
+  },
+  {
+    "title": "Little Lion Man",
+    "artist": "Mumford & Sons",
+    "tags": {
+      "folk": 1.0,
+      "indie folk": 0.78,
+      "indie": 0.41,
+      "british": 0.36,
+      "music to chase squirrels by": 0.08,
+      "acoustic": 0.05,
+      "bluegrass": 0.03,
+      "banjo": 0.01,
+      "folk rock": 0.01,
+      "love at first listen": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "\"Little Lion Man\" is performed by the band Mumford & Sons, a London folk quartet. The song was first released in the United Kingdom on 28th September, 2009. The song reached #24 in the charts, and #21 in Ireland. After the song's success, it was released in Australia, where it reached #16 in the top charts. Also featured in its single is \"To Darkness\". Rose to number 1 in the Triple J hottest 100 2010 (Australia)"
+  },
+  {
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "tags": {
+      "folk": 1.0,
+      "acoustic": 0.89,
+      "female vocalists": 0.48,
+      "80s": 0.48,
+      "singer-songwriter": 0.19,
+      "folk rock": 0.07,
+      "soul": 0.06,
+      "pop": 0.02,
+      "rock": 0.02,
+      "sad": 0.01
+    },
+    "seed_tags": [
+      "folk"
+    ],
+    "bio": "“Fast Car“ by Tracy Chapman is a story about two lovers who met in the wrong place, and in the wrong time. The character speaking in first person has a hard relationship with their family. The lovers are also poor. The Fast Car Songfacts says: When the then unknown Tracy Chapman was booked to appear down the bill at the Nelson Mandela birthday concert at Wembley Stadium on June 11th 1988, little did she know her appearance would be the catalyst for a career breakthrough."
+  },
+  {
+    "title": "The Morning",
+    "artist": "The Weeknd",
+    "tags": {
+      "r&b": 1.0,
+      "canadian": 0.72,
+      "rnb": 0.48,
+      "dubstep": 0.23,
+      "soul": 0.09,
+      "indie": 0.07,
+      "electronic": 0.07,
+      "best of 2011": 0.02,
+      "2011": 0.02,
+      "10s": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "The morning has come for Abel and his love interest, and the high from the previous night sends Abel’s girl departing and Abel himself into a candid, reflective state about his musical progression as well as the females that emerge in his nightlife: prostitutes and strippers.\n\nA favorite of many XO fans (including Taylor Swift), this song has appeared on both Capital Xtra’s and Red Bull’s lists of best Weeknd songs.\n\nThis is the second of three tracks that would be produced (and ultimately secured) from producer Jeremy Rose."
+  },
+  {
+    "title": "2 On (feat. Schoolboy Q)",
+    "artist": "Tinashe",
+    "tags": {
+      "r&b": 1.0,
+      "sexy": 0.6,
+      "rnb": 0.29,
+      "pop": 0.2,
+      "ratchet music": 0.04,
+      "best of 2014": 0.04,
+      "hip hop": 0.02,
+      "contemporary rnb": 0.01,
+      "sex": 0.01,
+      "dance": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "“2 On” was released as Tinashe’s commercial debut single from Aquarius on January 21, 2014. The song, which features a rap verse from T.D.E. veteran ScHoolboy Q was written by Tinashe, Schoolboy Q, Bobby Brackins, DJ Mustard, Jon Redwine, and Marley Waters.\n\n“2 On” is an electro-R&B song that contains elements of trap production. During DJ Mustards streak of hit records, this song was the first in which a female act charted on one of his beats."
+  },
+  {
+    "title": "Wicked Games",
+    "artist": "The Weeknd",
+    "tags": {
+      "rnb": 1.0,
+      "r&b": 0.87,
+      "canadian": 0.43,
+      "fucking brilliant": 0.34,
+      "experimental": 0.14,
+      "soul": 0.09,
+      "electronic": 0.05,
+      "the weeknd": 0.02,
+      "rhythm and blues": 0.01,
+      "self-deprecating": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "Abel finds himself in a first-person narrative exploring the subject of romance with a female (possibly a prostitute or stripper), knowing that it will fail in the end. Despite having awareness of this, he dives into the interaction because he needs confidence.\n\n“Wicked Games” was The Weeknd’s first single released to radio, and hit platinum in 2013. Many fans refer to this track as the first song they heard by the Toronto native.\n\nIn June of 2015, “Wicked Games” was featured on the soundtrack to the boxing film Southpaw."
+  },
+  {
+    "title": "The Party & the After Party",
+    "artist": "The Weeknd",
+    "tags": {
+      "rnb": 1.0,
+      "r&b": 1.0,
+      "sex": 0.53,
+      "canadian": 0.42,
+      "soul": 0.16,
+      "electronic": 0.12,
+      "the weeknd": 0.05,
+      "drugs and alcohol have ruined my life": 0.02,
+      "r'n'b": 0.01,
+      "chill": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "In this two part song, Abel gives temporary love, sex, and drugs to a girl who desperately wants it. During the party, Abel’s not only willing, but more than happy to serve this girl.\n\nHowever, once he’s got her falling for him, Abel begins to show his true colors during the afterparty. Both the destructive lifestyle he lives and the come down from the drugs he’s taken have a toll on Abel when nobody’s looking.\n\nThe hook samples “Master of None” from  Beach House’s 2006 self-titled album."
+  },
+  {
+    "title": "Often",
+    "artist": "The Weeknd",
+    "tags": {
+      "sexy": 1.0,
+      "r&b": 0.81,
+      "rnb": 0.32,
+      "love": 0.32,
+      "dark": 0.12,
+      "canadian": 0.05,
+      "sex": 0.05,
+      "the weeknd": 0.02,
+      "drugged out": 0.01,
+      "alternative rnb": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "This song was originally released in 2014 along with the stand-alone records “Or Nah (Remix)” and “Drunk in Love (Remix).”\n\nIn March 2015, it was revealed that The Weeknd maybe publish another mixtape “And time stood still” which Often was the 8th track.\n\nThen, in July 2015, it was revealed that this song would appear as the fourth track on The Weeknd’s second studio album, Beauty Behind the Madness.\n\nA demo version of the song leaked on March 29, 2018.\n\n“Often” was certified 4x platinum by the RIAA on January 30, 2019."
+  },
+  {
+    "title": "Thinkin Bout You",
+    "artist": "Frank Ocean",
+    "tags": {
+      "rnb": 1.0,
+      "soul": 0.8,
+      "r&b": 0.33,
+      "2012": 0.28,
+      "neo-soul": 0.12,
+      "alternative rnb": 0.09,
+      "love": 0.07,
+      "thinking about you": 0.02,
+      "frank ocean": 0.01,
+      "love at first listen": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "\"Thinkin Bout You\" is a song by American singer-songwriter Frank Ocean, released as the lead single from his debut studio album, channel ORANGE. The song was written by Ocean and produced by Shea Taylor. Originally to be featured on Bridget Kelly's debut album, Ocean released his original version of the track for free on his tumblr. In May of 2012, the song was officially sent to radio and released onto iTunes as a single by Ocean. Kelly would later release her own version of the track entitled \"Thinking Bout Forever\"."
+  },
+  {
+    "title": "Novacane",
+    "artist": "Frank Ocean",
+    "tags": {
+      "rnb": 1.0,
+      "ofwgkta": 0.73,
+      "r&b": 0.36,
+      "smooth": 0.22,
+      "frank ocean": 0.08,
+      "soul": 0.06,
+      "neo-soul": 0.06,
+      "swag": 0.01,
+      "alternative rnb": 0.01,
+      "2011": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "\"Novacane\" is the debut single by American recording artist Frank Ocean. It was released as the lead single from his mixtape Nostalgia, Ultra. The song was written by Ocean, Tricky Stewart and Victor Alexander, and produced by Stewart. Lyrically, the song narrates a tale of a young female dental student who makes a living doing porn and who recreationally uses local anesthetic drugs that she acquires from her place of study. The song explores themes of isolation, loneliness and a lack of feeling caused by numbness."
+  },
+  {
+    "title": "Replay",
+    "artist": "Zendaya",
+    "tags": {
+      "r&b": 1.0,
+      "pop": 0.81,
+      "on re-re-repeat": 0.42,
+      "electropop": 0.16,
+      "love at first listen": 0.08,
+      "rnb": 0.03,
+      "dance": 0.03,
+      "uk garage": 0.01,
+      "american": 0.01,
+      "electronic": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "“Replay” is a glitch-influenced pop song where Zendaya compares her love to a song she loves playing repeatedly. This song is the lead single from Zendaya’s self-titled debut."
+  },
+  {
+    "title": "Sure Thing",
+    "artist": "Miguel",
+    "tags": {
+      "rnb": 1.0,
+      "sexy": 1.0,
+      "r&b": 0.44,
+      "miguel": 0.36,
+      "love": 0.11,
+      "soul": 0.08,
+      "male vocalists": 0.04,
+      "songs i never get sick of": 0.01,
+      "real r&b": 0.01,
+      "hip-hop": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "\"Sure Thing\" is a song by singer/songwriter Miguel, produced by Happy Perez, It was first posted onto YouTube & MySpace in 2007. It was later reworked and released as the second single to his debut album, All I Want Is You on November 26, 2010. The R&B song features neo-soul influences, and had been noted for its similarities to the work of singer Jon B. Sure Thing peaked at #1 on the U.S. Billboard Hot R&B/Hip-Hop Songs Chart and on it's original run peaked at #36 on the Billboard Hot 100 in the Spring of 2011."
+  },
+  {
+    "title": "High for This",
+    "artist": "The Weeknd",
+    "tags": {
+      "r&b": 1.0,
+      "soul": 0.96,
+      "electronic": 0.58,
+      "rnb": 0.53,
+      "canadian": 0.21,
+      "dubstep": 0.11,
+      "bedroom swag": 0.03,
+      "songs for those without any game": 0.01,
+      "the weeknd": 0.01,
+      "2011": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "The eerie opening track on The Weeknd’s debut project takes us into an interaction between Abel and a girl being introduced to the XO nightlife. This song also serves as a notice for listeners to prepare to dive into the life of an innovative, edgy artist.\n\nThe atmosphere depicted in this track is both dark and mysterious, leading to The Weeknd assuming a dominant position. However, this should not portray a non-consensual situation, as The Weeknd has explained:"
+  },
+  {
+    "title": "Lost",
+    "artist": "Frank Ocean",
+    "tags": {
+      "rnb": 1.0,
+      "soul": 0.7,
+      "r&b": 0.31,
+      "neo-soul": 0.31,
+      "hip-hop": 0.11,
+      "alternative rnb": 0.05,
+      "american": 0.05,
+      "pop": 0.01,
+      "rhythm and blues": 0.01,
+      "r'n'b": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "“Lost” is the fourth single from Frank Ocean’s critically acclaimed debut studio album, Channel Orange.\n\nThe protagonist in the song is a drug supplier who uses his girlfriend as a drug mule. His lover gets lost in the intensity of the jet-setting lifestyle of drug trafficking and subsequent money and lavish gifts that come along with it. He believes that one day she will live a normal life away from this criminal lifestyle, but it must come after one last smuggle, which leads to another one last smuggle."
+  },
+  {
+    "title": "Coming Down",
+    "artist": "The Weeknd",
+    "tags": {
+      "canadian": 1.0,
+      "rnb": 0.81,
+      "r&b": 0.42,
+      "rhythm and blues": 0.16,
+      "10s": 0.08,
+      "toronto": 0.05,
+      "soul": 0.05,
+      "the weeknd": 0.02,
+      "2011": 0.02,
+      "electronic": 0.02
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "“Coming Down” details the feelings of a young man who, when under the influence, doesn’t seem to care about his partner, yet, post-high, his feelings for her re-surface, in spite of his implied infidelity to her.\n\nThe House of Balloons version of the track samples a quote from Japanese voice actor Ayako Kawasumi in the anime Fate/Stay Night. This sample does not appear on the remastered Trilogy version."
+  },
+  {
+    "title": "Hey Daddy (Daddy's Home)",
+    "artist": "Usher",
+    "tags": {
+      "usher": 1.0,
+      "rnb": 0.94,
+      "r&b": 0.44,
+      "the runners": 0.23,
+      "pop": 0.09,
+      "male vocalists": 0.03,
+      "rhythm and blues": 0.02,
+      "daddys hom": 0.01,
+      "10s": 0.01,
+      "the club": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "\"Hey Daddy (Daddy's Home)\" is a chart-topping R&B single by American singer, songwriter, and dancer Usher. Released on December 8, 2009, as the lead single from his sixth studio album, \"Raymond v. Raymond,\" the song became an instant hit and showcased Usher's smooth vocals and charismatic stage presence.\n\nThe track was produced by longtime collaborator and renowned producer Rico Love, who helped create a sultry and seductive atmosphere that perfectly complemented Usher's signature style."
+  },
+  {
+    "title": "Adorn",
+    "artist": "Miguel",
+    "tags": {
+      "rnb": 1.0,
+      "r&b": 0.51,
+      "2012": 0.15,
+      "sexy": 0.15,
+      "miguel": 0.05,
+      "soul": 0.05,
+      "romantic": 0.05,
+      "10s": 0.02,
+      "love at first listen": 0.01,
+      "feel good": 0.01
+    },
+    "seed_tags": [
+      "r&b"
+    ],
+    "bio": "\"Adorn\" is a song by singer & songwriter Miguel, released as the lead single from his second album 'Kaleidoscope Dream' on August 7, 2012. The song was produced by Miguel, who was inspired by his girlfriend (now ex-wife), model and artist Nazanin Mandi aswell as a series of dreams he had prior to writing the song. Adorn features on-beat sub-bass sounds, falsetto howls, irregular vocal echoes, obscured synths, and sparse keyboard arrangements. The lyrics feature brazen declarations of affection"
+  },
+  {
+    "title": "My Own Summer (Shove It)",
+    "artist": "Deftones",
+    "tags": {
+      "nu metal": 1.0,
+      "metal": 0.93,
+      "alternative": 0.36,
+      "alternative metal": 0.32,
+      "alternative rock": 0.14,
+      "rock": 0.11,
+      "deftones": 0.1,
+      "90s": 0.03,
+      "nu-metal": 0.02,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"My Own Summer (Shove It)\" is a song by American alternative metal band Deftones, released in 1997 by Maverick Records as the first single from their second album Around The Fur. It was Deftones' first charting single, reaching number 29 in the UK Singles Chart. The song also features backing vocals from bassist Chi Cheng, in the chorus. The song has been described as a defining track of the nu metal and alternative metal genres.\n\nThe video for \"My Own Summer (Shove It)\""
+  },
+  {
+    "title": "Chop Suey!",
+    "artist": "System of a Down",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.9,
+      "rock": 0.4,
+      "system of a down": 0.36,
+      "alternative": 0.16,
+      "nu metal": 0.09,
+      "hard rock": 0.05,
+      "alternative rock": 0.01,
+      "soad": 0.01,
+      "heavy metal": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Chop Suey!\" is a song by the American heavy metal band System of a Down. It was released on August 13, 2001, as the lead single from their second studio album, \"Toxicity\" (2001). The song earned the band its first Grammy nomination in 2002 for Best Metal Performance at the 44th Annual Grammy Awards. \"Chop Suey!\" is widely regarded as the band’s signature song, and its music video has accumulated over one billion views on YouTube.\n\nThe lyrics of the song have been described as surrealist."
+  },
+  {
+    "title": "Toxicity",
+    "artist": "System of a Down",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.99,
+      "rock": 0.37,
+      "system of a down": 0.35,
+      "alternative": 0.15,
+      "nu metal": 0.08,
+      "toxicity": 0.04,
+      "hard rock": 0.01,
+      "alternative rock": 0.01,
+      "heavy metal": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Toxicity\" is a single by System of a Down, released in 2002. It was originally released on the Toxicity album (2001).\n\nThe writing credit for the song is Malakian/Odadjian/Tankian.\n\nAlthough it never achieved the mainstream success of \"Chop Suey!\" and \"B.Y.O.B.\", Toxicity remains one of System of a Down's most popular songs among fans. The song was ranked #14 on VH1's 40 Greatest Metal Songs [1].\n\nThe song is in C minor key and it is played on dropped C tuned guitar.[citation needed]"
+  },
+  {
+    "title": "Duality",
+    "artist": "Slipknot",
+    "tags": {
+      "nu metal": 1.0,
+      "metal": 0.98,
+      "alternative metal": 0.45,
+      "slipknot": 0.34,
+      "rock": 0.1,
+      "heavy metal": 0.07,
+      "nu-metal": 0.07,
+      "alternative": 0.01,
+      "metalcore": 0.01,
+      "aggressive": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Duality\" is a song by American heavy metal band Slipknot, the song is released as the first single from their third album Vol. 3: (The Subliminal Verses), released on June 14, 2004.\n\n\"Duality\" was originally released as a CD single on May 4, 2004. On May 25 the single was released on 7-inch red vinyl to coincide with the release of the album. There is also a 7-inch picture disc release which includes the same track listing.\n\n\"Duality\" was the band's first single to chart in the Billboard Hot 100"
+  },
+  {
+    "title": "Change (In the House of Flies)",
+    "artist": "Deftones",
+    "tags": {
+      "metal": 1.0,
+      "rock": 0.91,
+      "alternative rock": 0.58,
+      "alternative": 0.54,
+      "deftones": 0.21,
+      "alternative metal": 0.21,
+      "nu metal": 0.16,
+      "beautiful": 0.03,
+      "atmospheric": 0.02,
+      "melancholy": 0.02
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Change (In the House of Flies)\" was the first single from Deftones' third album \"White Pony\" released in May 2000. It remains their most commercially successful single to date, peaking at number three in Billboard's Modern Rock Tracks chart, number nine in the Mainstream Rock Tracks chart and at 53 in the UK Singles Chart.\n\nLead singer Chino Moreno once stated that this is the only song that truly captured the atmosphere he had in mind for the album \"White Pony\"."
+  },
+  {
+    "title": "Aerials",
+    "artist": "System of a Down",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.88,
+      "rock": 0.39,
+      "system of a down": 0.33,
+      "alternative": 0.15,
+      "nu metal": 0.09,
+      "alternative rock": 0.05,
+      "hard rock": 0.01,
+      "00s": 0.01,
+      "soad": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "Aerials” was released in June, 2002 as the third single from System of a Down’s second album Toxicity, which itself was released in September, 2001. It was critically and commercially successful; the song was nominated for Best Hard Rock Performance at the 2003 Grammy Awards.\n\nAlthough Daron Malakian said in some shows that “Aerials” doesn’t mean anything, the overall theme of the song is our mistaken views of ourselves as being individual and isolated from the rest and how we actually are a tiny part of something greater"
+  },
+  {
+    "title": "Sextape",
+    "artist": "Deftones",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.86,
+      "alternative rock": 0.57,
+      "deftones": 0.3,
+      "beautiful": 0.14,
+      "rock": 0.13,
+      "alternative": 0.09,
+      "dream pop": 0.03,
+      "nu metal": 0.03,
+      "shoegaze": 0.02
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Sextape\" is the eighth track from Deftones' sixth studio album Diamond Eyes.\n\nFrontman Chino Moreno discussed this lament about spiritual isolation with Artist Direct. \n\nSaid Moreno: “I love that one; it jumps around a lot. I was going to fix it so every verse told one cohesive story, but I decided that I really like it the way it is. It’s really fragmented. Pieces of information are in different places—under the water and in the city. It’s broad, and it feels really good."
+  },
+  {
+    "title": "Blind",
+    "artist": "Korn",
+    "tags": {
+      "nu metal": 1.0,
+      "metal": 0.87,
+      "rock": 0.12,
+      "korn": 0.11,
+      "nu-metal": 0.05,
+      "alternative metal": 0.05,
+      "alternative rock": 0.04,
+      "alternative": 0.01,
+      "grunge": 0.01,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Blind\" is a song by American nu metal band Korn for their self-titled debut album. It was released as the album's first single in August 1994. \"Blind\" had been written while Jonathan Davis was in Sexart before he left the band to join Korn. The song was composed entirely by Dennis Shinn.\n\nKorn's contribution came once they re-recorded the song for their debut album LP 1994. Even though the song was completed by Sexart, Korn added an extended song intro, utilizing drum cymbals, and an added small Bass-Line."
+  },
+  {
+    "title": "Psychosocial",
+    "artist": "Slipknot",
+    "tags": {
+      "metal": 1.0,
+      "nu metal": 0.97,
+      "alternative metal": 0.43,
+      "slipknot": 0.37,
+      "nu-metal": 0.1,
+      "heavy metal": 0.09,
+      "rock": 0.06,
+      "metalcore": 0.01,
+      "psychosocial": 0.01,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Psychosocial\" is a song by American heavy metal band Slipknot. Released as the second single from the band's fourth studio album, All Hope Is Gone (2008). The song entered airplay on June 26, 2008. It was originally planned for release as a digital single on July 1 but was delayed and released on July 7. Slipknot performed \"Psychosocial\" live for the first time on July 9, 2008, at the White River Amphitheatre in Auburn, Washington.\n\nIn 2020, Kerrang and Louder Sound ranked the song number nine and number four"
+  },
+  {
+    "title": "B.Y.O.B.",
+    "artist": "System of a Down",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.94,
+      "rock": 0.35,
+      "alternative": 0.32,
+      "system of a down": 0.12,
+      "nu metal": 0.08,
+      "hard rock": 0.04,
+      "heavy metal": 0.01,
+      "progressive metal": 0.01,
+      "political": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"B.Y.O.B.\" (\"Bring Your Own Bombs\") is a song by American heavy metal band System of a Down. It was released in March 2005 as the lead single from their fourth studio album, Mezmerize. Like their earlier song \"Boom!\", it was written as a protest against the Iraq War. The song reached number 27 on the US Billboard Hot 100, marking the band's only top 40 hit.\n\nDirected by Jake Nava, the music video for \"B.Y.O.B.\" depicts an army of soldiers marching through the streets"
+  },
+  {
+    "title": "Freak on a Leash",
+    "artist": "Korn",
+    "tags": {
+      "nu metal": 1.0,
+      "metal": 0.75,
+      "rock": 0.32,
+      "korn": 0.31,
+      "nu-metal": 0.11,
+      "alternative metal": 0.1,
+      "90s": 0.07,
+      "alternative": 0.02,
+      "alternative rock": 0.02,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Freak on a Leash\" is a song by the American nu metal band Korn, featured on the group's 1998 studio album \"Follow the Leader\". Prior to the album's release, Korn had an instrumental section of the song, described as a \"noisy guitar break.\" The section was taken out of the song after their fans requested it be taken out. After Follow the Leader's release, the song was released as a single on May 25, 1999, and since then, it has been re-released over ten times. The song uses dissonance, distortion, and effects, and is \"aggressive.\""
+  },
+  {
+    "title": "Risk",
+    "artist": "Deftones",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 0.71,
+      "nu metal": 0.25,
+      "post-rock": 0.11,
+      "deftones": 0.04,
+      "alternative rock": 0.04,
+      "rock": 0.03,
+      "eargasm": 0.01,
+      "post-nerdcore": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "The ninth song from Deftones' sixth studio album Diamond Eyes, this song lyrically deals with the band’s former bassist Chi Cheng, who was left in a coma following a car accident in November of 2008. He subsequently remained debilitated in a coma for five years until his death of cardiac arrest in April of 2013."
+  },
+  {
+    "title": "Before I Forget",
+    "artist": "Slipknot",
+    "tags": {
+      "metal": 1.0,
+      "nu metal": 0.94,
+      "heavy metal": 0.4,
+      "slipknot": 0.38,
+      "rock": 0.12,
+      "alternative metal": 0.11,
+      "nu-metal": 0.05,
+      "alternative": 0.01,
+      "hard rock": 0.01,
+      "metalcore": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Before I Forget\" is a song by American heavy metal band Slipknot. It was released as the third single from the band's third studio album, Vol. 3: (The Subliminal Verses) (2004). The song won a Grammy Award for Best Metal Performance in 2006.\n\n\"Before I Forget\" borrows elements from a much older Slipknot song \"Carve\", recorded before their self-titled album. The earliest version was in 1996 with Anders Colsefni on vocals. \"Carve\" was for the SR Demo 1997, referred to by fans as Crowz."
+  },
+  {
+    "title": "Wait and Bleed",
+    "artist": "Slipknot",
+    "tags": {
+      "nu metal": 1.0,
+      "metal": 0.93,
+      "slipknot": 0.39,
+      "heavy metal": 0.33,
+      "rock": 0.11,
+      "alternative metal": 0.08,
+      "hardcore": 0.03,
+      "nu-metal": 0.01,
+      "metalcore": 0.01,
+      "hard rock": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "“Wait and Bleed” is about a man who has constant dreams of his suicide by slitting his wrists. One day, he wakes to find that his dream is a reality. He tries to fall back to sleep, but he realizes that this is it. This is final. He has finally done it.\n\nIt was nominated for the Grammy for Best Metal Performance in 2001, losing to Deftones' “Elite.” Slipknot would have three further nominations (“Left Behind” in 2002, “My Plague” in 2003 and “Vermillion” in 2005) before winning the Grammy in 2006 with “Before I Forget.”"
+  },
+  {
+    "title": "Mascara",
+    "artist": "Deftones",
+    "tags": {
+      "alternative metal": 1.0,
+      "metal": 1.0,
+      "nu metal": 0.49,
+      "alternative rock": 0.45,
+      "deftones": 0.19,
+      "alternative": 0.14,
+      "90s": 0.09,
+      "post-hardcore": 0.02,
+      "rock": 0.02,
+      "american artist": 0.01
+    },
+    "seed_tags": [
+      "metal"
+    ],
+    "bio": "\"Mascara\" is written about Chino’s then-wife, Celeste. He describes in an interview that his former wife hardly listened to his music. He describes a time when she listened in the car with him. After it finished, she had no reaction, which frustrated him tremendously."
+  },
+  {
+    "title": "Brain Stew",
+    "artist": "Green Day",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.7,
+      "rock": 0.43,
+      "90s": 0.35,
+      "green day": 0.14,
+      "alternative rock": 0.07,
+      "alternative": 0.04,
+      "pop punk": 0.01,
+      "887 cimx": 0.01,
+      "1996": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"Brain Stew/Jaded\" is the third single from Green Day's 1995 album Insomniac released in 1996. The two songs are transitional: \"Brain Stew\" ending and moving right into \"Jaded\" without the music stopping. They are tracks 10 and 11 on both Insomniac (the band's second major-label album, and fourth overall) and the 2001 greatest-hits album, International Superhits!. The two were very popular, and they became an alternative rock radio staple.\nThe composition of \"Brain Stew\" is relatively simple."
+  },
+  {
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.69,
+      "rock": 0.42,
+      "90s": 0.36,
+      "green day": 0.14,
+      "pop punk": 0.07,
+      "alternative": 0.06,
+      "alternative rock": 0.01,
+      "1994": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"Basket Case\" is a song by the American rock band Green Day, released on August 1st, 1994, by Reprise Records as the second single from the band's third studio album, Dookie. The song spent five weeks at the top of the US Billboard Alternative Songs chart and garnered a Grammy Award nomination in the category for Best Rock Vocal Performance by a Duo or Group. In 2001, the song appeared on their greatest hits album International Superhits!.\n\nGreen"
+  },
+  {
+    "title": "Shut Me Up",
+    "artist": "Mindless Self Indulgence",
+    "tags": {
+      "industrial": 1.0,
+      "punk": 0.66,
+      "industrial jungle pussy punk": 0.42,
+      "electronic": 0.42,
+      "rock": 0.1,
+      "alternative": 0.07,
+      "industrial rock": 0.06,
+      "mindless self indulgence": 0.01,
+      "electropunk": 0.01,
+      "msi": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "All the Small Things",
+    "artist": "blink-182",
+    "tags": {
+      "punk rock": 1.0,
+      "pop punk": 0.75,
+      "punk": 0.47,
+      "rock": 0.47,
+      "blink 182": 0.15,
+      "90s": 0.05,
+      "alternative": 0.05,
+      "alternative rock": 0.01,
+      "pop": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"All the Small Things\" is a song by the rock band blink-182. It was the second single and eighth track released from the band's third album, Enema of the State. The track was composed primarily by guitarist and vocalist Tom DeLonge as an ode to his then girlfriend. Recorded in Los Angeles with producer Jerry Finn, the song was created with the intention of shipping it to radio, as the trio felt they needed a single \"really catchy and basic.\"\n\nThe single was released on January 18"
+  },
+  {
+    "title": "Fat Lip",
+    "artist": "Sum 41",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.66,
+      "pop punk": 0.4,
+      "rock": 0.36,
+      "sum 41": 0.14,
+      "alternative": 0.06,
+      "alternative rock": 0.05,
+      "skate punk": 0.01,
+      "canadian": 0.01,
+      "rapcore": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"Fat Lip\" is the first single off the pop punk band Sum 41's second album, All Killer, No Filler. It is the band's most successful single, topping the Billboard Modern Rock chart, as well as MTV's Total Request Live and MuchMusic's MuchMusic Countdown in the summer of 2001.\n\nThe high-tempo song includes elements of rapcore, hip-hop (particularly Beastie Boys), and pop punk, with Deryck, Dave, and Steve getting some lines in (Deryck providing some hip-hop while mainly doing the singing)."
+  },
+  {
+    "title": "Self Esteem",
+    "artist": "The Offspring",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.61,
+      "rock": 0.4,
+      "90s": 0.36,
+      "alternative": 0.14,
+      "alternative rock": 0.08,
+      "the offspring": 0.05,
+      "grunge": 0.01,
+      "hard rock": 0.01,
+      "offspring": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"Self Esteem\" is a song by the American punk rock group The Offspring. It is the eighth (or seventh, on cassette) track from their third studio album Smash and was released as the second single from the album. The song was a worldwide hit, reaching number one in Latvia, Norway, and Sweden and was one of the most successful singles released by the band. However, frontman Dexter Holland mentioned in the Complete Music Video Collection that this song has not been very popular in Japan."
+  },
+  {
+    "title": "American Idiot",
+    "artist": "Green Day",
+    "tags": {
+      "punk rock": 1.0,
+      "rock": 0.67,
+      "punk": 0.39,
+      "alternative": 0.31,
+      "green day": 0.15,
+      "test": 0.12,
+      "testing": 0.12,
+      "pop punk": 0.02,
+      "alternative rock": 0.02,
+      "00s": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"American Idiot\" is a song by Green Day and is the first single from their seventh album, American Idiot. It criticizes the post 9/11 U.S., referring to such issues as paranoia, propaganda and media.\n\nAccording to the Songfacts, Billie Joe was inspired to write this song after hearing a jingoistic Lynyrd Skynyrd song being played on his car radio, whilst driving to the studio. \n\nReleased in 2004, the single peaked at #61 on the Billboard Hot 100,"
+  },
+  {
+    "title": "I'm Not Okay (I Promise)",
+    "artist": "My Chemical Romance",
+    "tags": {
+      "rock": 1.0,
+      "emo": 0.87,
+      "alternative": 0.52,
+      "punk": 0.48,
+      "my chemical romance": 0.23,
+      "punk rock": 0.15,
+      "alternative rock": 0.14,
+      "pop punk": 0.03,
+      "mcr": 0.02,
+      "<3": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"I'm Not Okay (I Promise)\" is a song by the American rock band My Chemical Romance from their second studio album, Three Cheers for Sweet Revenge (2004). \"I'm Not Okay (I Promise)\" is a pop-punk, emo, and emo pop song, conceived and recorded after the A&R man Craig Aaronson and the producer Howard Benson found a vocal line in a previously recorded demo, and urged the group to build it into a complete song. The track was written by band members Frank Iero, Matt Pelissier, Ray Toro, Gerard Way, and Mikey Way, and was produced by Benson."
+  },
+  {
+    "title": "Welcome to Paradise",
+    "artist": "Green Day",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.67,
+      "rock": 0.33,
+      "green day": 0.25,
+      "alternative": 0.12,
+      "90s": 0.1,
+      "pop punk": 0.08,
+      "alternative rock": 0.02,
+      "american": 0.01,
+      "pop-punk": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "\"Welcome to Paradise\" is a song by the American rock band Green Day. It first appeared as the third track on the band's second studio album, Kerplunk (1991). It was re-recorded and rereleased as the fifth track on the band's third studio album, Dookie (1994), and released as the album's third single. Its physical release was exclusive to the United Kingdom on October 17th, 1994, though the song still saw radio airplay in the United States. The song peaked at number 56 on the US Billboard Hot 100 Airplay chart."
+  },
+  {
+    "title": "Still Waiting",
+    "artist": "Sum 41",
+    "tags": {
+      "punk rock": 1.0,
+      "punk": 0.59,
+      "pop punk": 0.34,
+      "rock": 0.31,
+      "sum 41": 0.08,
+      "alternative": 0.04,
+      "canadian": 0.02,
+      "energetic": 0.01,
+      "alternative rock": 0.01,
+      "fucking awesome": 0.01
+    },
+    "seed_tags": [
+      "punk"
+    ],
+    "bio": "“Still Waiting” is a song written by Sum 41’s lead vocalist Deryck Whibley and was influenced by the events of 9/11. In an MTV interview he said:\n\n\"It’s not directly about 9/11 or the war on terrorism. It’s about the war on everything. It’s about the world as we know it. It’s no secret that the world doesn’t get along and there’s all this hatred. It’s everything to do with how this world functions.\""
+  },
+  {
+    "title": "Could You Be Loved",
+    "artist": "Bob Marley & The Wailers",
+    "tags": {
+      "reggae": 1.0,
+      "bob marley": 0.26,
+      "roots reggae": 0.14,
+      "80s": 0.11,
+      "jamaican": 0.04,
+      "bob marley and the wailers": 0.02,
+      "jamaica": 0.02,
+      "1980": 0.01,
+      "classic roots reggae": 0.01,
+      "summer": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "“Could You Be Loved” is a song by reggae group Bob Marley & the Wailers. It was released in 1980 on their last album Uprising. \n\nThe song was written in 1979 on an airplane while The Wailers were experimenting on guitar. The song is considered by many reggae fans to be disco influenced, and by extension influencing the dancehall genre"
+  },
+  {
+    "title": "Three Little Birds",
+    "artist": "Bob Marley & The Wailers",
+    "tags": {
+      "reggae": 1.0,
+      "bob marley": 0.37,
+      "70s": 0.14,
+      "jamaican": 0.13,
+      "mellow": 0.05,
+      "roots reggae": 0.05,
+      "three little birds": 0.02,
+      "happy": 0.01,
+      "bob marley and the wailers": 0.01,
+      "chillout": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Three Little Birds\" is a song by Bob Marley & The Wailers from their 1977 album Exodus. It is one of Bob Marley's most popular songs. The single was released in 1980 and reached the Top 20 in the UK, peaking at number 17. The song has been covered by numerous other artists. One of the most notable covers was by English singer Connie Talbot, whose version reached number one on the Billboard Hot Singles Sales chart in 2008."
+  },
+  {
+    "title": "Jamming",
+    "artist": "Bob Marley & The Wailers",
+    "tags": {
+      "reggae": 1.0,
+      "roots reggae": 0.26,
+      "bob marley": 0.16,
+      "70s": 0.14,
+      "jamaican": 0.04,
+      "party": 0.01,
+      "mellow": 0.01,
+      "jamming": 0.01,
+      "chill": 0.01,
+      "1977": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Jamming\" is a song by the reggae band Bob Marley & the Wailers from their 1977 album Exodus. The song also appears on the Diamond certified compilation  Legend. The single reached #9 on the UK Official charts."
+  },
+  {
+    "title": "Santeria",
+    "artist": "Sublime",
+    "tags": {
+      "ska": 1.0,
+      "reggae": 0.85,
+      "90s": 0.37,
+      "rock": 0.28,
+      "sublime": 0.14,
+      "alternative": 0.09,
+      "alternative rock": 0.06,
+      "ska punk": 0.02,
+      "punk": 0.01,
+      "love sublime and santeria": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Santeria\" is a song by Sublime on their third album, Sublime. The band Sublime has reggae, rock, and mexican influences. Many would say their largest influence is the Jamaican reggae artist Bob Marley. The song includes the bassline and pre-rhythm guitar riff from Sublime's earlier song \"Lincoln Highway Dub\" off the album Robbin' the Hood.\n\nThis song tells the story of a jealous ex-boyfriend pursuing to reclaim his ex-girlfriend from a man. The lead singer of Sublime"
+  },
+  {
+    "title": "It Wasn't Me",
+    "artist": "Shaggy",
+    "tags": {
+      "reggae": 1.0,
+      "pop": 0.59,
+      "shaggy": 0.34,
+      "hip-hop": 0.27,
+      "rnb": 0.13,
+      "00s": 0.07,
+      "dancehall": 0.07,
+      "funny": 0.02,
+      "2000": 0.01,
+      "2000s": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"It Wasn't Me\" is a song by rapper Shaggy, the lead single of his fifth studio album, Hot Shot (2000) released on November 7, 2000. The song features vocals from singer Ricardo \"RikRok\" Ducent. The lyrics of the song depict a man portrayed by Ricardo asking his friend played by Shaggy what to do after his girlfriend caught him cheating on her with \"the girl next door\". His friend's advice is to deny everything with the phrase \"it wasn't me\", despite clear evidence to the contrary."
+  },
+  {
+    "title": "Baby, I Love Your Way",
+    "artist": "Big Mountain",
+    "tags": {
+      "reggae": 1.0,
+      "90s": 0.62,
+      "pop": 0.24,
+      "big mountain": 0.14,
+      "reggae-pop": 0.04,
+      "1994": 0.04,
+      "male vocalists": 0.03,
+      "reggae roots": 0.01,
+      "dance": 0.01,
+      "soundtrack": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "Baby, I Love Your Way is a song written and performed by singer Peter Frampton that was first featured on Frampton's 1975 album, Frampton.\n\nA live version (4:37) of the song was later released on his 1976 multi-platinum album Frampton Comes Alive!, where it gained popularity as a hit song, peaking at #12 on the Billboard Hot 100 chart.\n\nThe most popular cover version of this song by Big Mountain from 1994 is often mistakenly credited to Bob Marley and also to UB40 due to mislabeled MP3 files which circulated through P2P networks"
+  },
+  {
+    "title": "Angel",
+    "artist": "Shaggy",
+    "tags": {
+      "reggae": 1.0,
+      "shaggy": 0.47,
+      "pop": 0.23,
+      "rnb": 0.17,
+      "hip-hop": 0.07,
+      "955 wkqi": 0.05,
+      "dancehall": 0.02,
+      "angel": 0.01,
+      "hip hop": 0.01,
+      "makes me smile": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Angel\" is the second single by Shaggy featuring singer Rayvon. Sampling Steve Miller's \"The Joker\" (1973) & interpolating Chip Taylor's \"Angel of the Morning\" (1967), it was released to radio on January 9, 2001 as the follow-up to Shaggy's international #1 hit, \"It Wasn't Me\" featuring Ricardo Ducent. \n\nAngel debuted at #81 on the US Billboard Hot 100 on the week ending December 30, 2000. The song first entered the top 40 at #39 on the week ending January 20"
+  },
+  {
+    "title": "Welcome to Jamrock",
+    "artist": "Damian Marley",
+    "tags": {
+      "reggae": 1.0,
+      "dancehall": 0.35,
+      "jamaica": 0.17,
+      "ragga": 0.15,
+      "damian marley": 0.07,
+      "hip-hop": 0.03,
+      "welcome to jamrock": 0.02,
+      "roots reggae": 0.01,
+      "chill": 0.01,
+      "chillout": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "Welcome to Jamrock\" is the first single from Damian Marley's album of the same name.\n\nLyrics\n\nWelcome to Jamrock covers issues such as crime, poverty and political corruption as part of the harsh reality of \"Jamrock\", Marley's personification of Jamaica, as opposed to the Jamaica advertised as a popular tourist destination. Marley laments Jamaica's high crime rate and unceasing violence, demanding that those in charge do something about it. In this sense he carries on the legacy of his father before him"
+  },
+  {
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "tags": {
+      "reggae": 1.0,
+      "dancehall": 0.99,
+      "sean paul": 0.42,
+      "hip-hop": 0.39,
+      "dance": 0.18,
+      "party": 0.06,
+      "reggaeton": 0.06,
+      "hip hop": 0.01,
+      "sexy": 0.01,
+      "rap": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Temperature\" is a reggae–dancehall song written by Sean Paul for his third album The Trinity. The song reached #1 on the U.S. Billboard Hot 100, Sean Paul's third U.S. #1 along with \"Get Busy\" and \"Baby Boy\" with Beyonce.\n\n\"Temperature\" was the (second US single) from Sean Paul's The Trinity album. The song was produced by Rohan \"Snowcone\" Fuller and received a positive reception from music critics. The song was released as the second U.S. single"
+  },
+  {
+    "title": "Can't Remember to Forget You (feat. Rihanna)",
+    "artist": "Shakira",
+    "tags": {
+      "pop": 1.0,
+      "reggae": 0.63,
+      "2014": 0.34,
+      "rock": 0.27,
+      "dance": 0.08,
+      "female vocalists": 0.06,
+      "pop rock": 0.06,
+      "best of 2014": 0.02,
+      "rihanna": 0.02,
+      "sexy": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Can't Remember to Forget You\" is a song by Colombian singer Shakira, featuring Barbadian singer Rihanna. It was released on January 13, 2014 by Live Nation Entertainment and RCA Records as the lead single from Shakira's upcoming fourth English studio album - her eighth studio album overall. The music video was shot in a Los Angeles mansion, and was directed by Joseph Kahn.\nCan't Remember to Forget You\" is a \"new wave pop\" song containing \"guitar-tinged\" music."
+  },
+  {
+    "title": "Waiting In Vain",
+    "artist": "Bob Marley & The Wailers",
+    "tags": {
+      "reggae": 1.0,
+      "roots reggae": 0.32,
+      "bob marley": 0.2,
+      "mellow": 0.14,
+      "love": 0.07,
+      "70s": 0.05,
+      "jamaican": 0.04,
+      "1977": 0.01,
+      "bob marley and the wailers": 0.01,
+      "lovers rock": 0.01
+    },
+    "seed_tags": [
+      "reggae"
+    ],
+    "bio": "\"Waiting In Vain\" is a Song from the Exodus 1977 album by Jamaican reggae band Bob Marley and the Wailers, first released in June 1977 through Island Records, following Rastaman Vibration (1976). The album's production has been characterized as laid-back with pulsating bass beats and an emphasis on piano, trumpet and guitar. Unlike previous albums from the band, Exodus thematically moves away from cryptic story-telling; instead it revolves around themes of change, religious politics, and sexuality."
+  },
+  {
+    "title": "Amber",
+    "artist": "311",
+    "tags": {
+      "reggae": 1.0,
+      "chill": 0.9,
+      "alternative": 0.42,
+      "mellow": 0.42,
+      "ska": 0.11,
+      "alternative rock": 0.1,
+      "rock": 0.09,
+      "311": 0.03,
+      "summer": 0.02,
+      "reggae rock": 0.02
+    },
+    "seed_tags": [
+      "chill",
+      "reggae"
+    ],
+    "bio": "\"Amber\" is a song from American rock band 311. A reggae rock song, \"Amber\" was inspired by vocalist Nick Hexum's relationship with singer Nicole Scherzinger. Scherzinger appears briefly in the music video, playing in the ocean with Hexum. It reached number 13 on the Billboard Modern Rock Tracks chart. It was certified 3× Platinum by the RIAA.\n\nThe song's intro was remixed on Greatest Hits '93–'03.\n\nA live performance video clip of \"Amber\" was featured on the DVD extras for the 2004 movie"
+  },
+  {
+    "title": "From Eden",
+    "artist": "Hozier",
+    "tags": {
+      "blues": 1.0,
+      "indie": 0.79,
+      "irish": 0.52,
+      "soul": 0.4,
+      "2014": 0.07,
+      "2010s": 0.04,
+      "singer-songwriter": 0.02,
+      "male vocal": 0.01,
+      "love at first listen": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "blues"
+    ],
+    "bio": "“From Eden” is the title song of Hozier’s second EP, and also appears on his eponymous studio album from 2014. He says he wrote it in a tongue-in-cheek way from the point of view of the devil looking at something innocent and seeing it as a missing part. The song tries to woo a woman while admitting that the relationship would be deeply flawed."
+  },
+  {
+    "title": "I'd Rather Go Blind",
+    "artist": "Etta James",
+    "tags": {
+      "soul": 1.0,
+      "blues": 0.79,
+      "female vocalists": 0.4,
+      "jazz": 0.28,
+      "60s": 0.14,
+      "etta james": 0.05,
+      "rhythm and blues": 0.02,
+      "female": 0.01,
+      "oldies": 0.01,
+      "female vocalist": 0.01
+    },
+    "seed_tags": [
+      "blues"
+    ],
+    "bio": "I'd Rather Go Blind stands as one of the most emotionally charged blues and soul songs of the 20th century, first recorded by Etta James in 1967. Originally released as the B-side to Tell Mama, this powerful ballad emerged during a pivotal era in American music when blues and soul were evolving into new forms of expression. The song's raw emotional depth and James' haunting vocal delivery would influence generations of artists across multiple genres."
+  },
+  {
+    "title": "Slow Dancing in a Burning Room",
+    "artist": "John Mayer",
+    "tags": {
+      "blues": 1.0,
+      "singer-songwriter": 0.99,
+      "acoustic": 0.52,
+      "mellow": 0.51,
+      "rock": 0.24,
+      "john mayer": 0.16,
+      "male vocalists": 0.11,
+      "chill": 0.03,
+      "pop": 0.03,
+      "beautiful": 0.03
+    },
+    "seed_tags": [
+      "blues"
+    ],
+    "bio": "“Slow Dancing In A Burning Room” is the eighth track on Continuum. It has since become one of Mayer’s most enduring hits, loved amongst fans for its highly emotional lyrics and impassioned guitar solo.\n\nMayer combines two separate images to create his title (and lyrical hook):\n\nThe burning room, a symbol of their relationship, communicates the chaos and destruction of their current state.\n\nThe slow dancing, a symbol of both their complacency and their initial love"
+  },
+  {
+    "title": "Roadhouse Blues",
+    "artist": "The Doors",
+    "tags": {
+      "classic rock": 1.0,
+      "blues": 0.64,
+      "rock": 0.4,
+      "psychedelic rock": 0.33,
+      "the doors": 0.13,
+      "blues rock": 0.12,
+      "60s": 0.06,
+      "70s": 0.02,
+      "psychedelic": 0.01,
+      "doors": 0.01
+    },
+    "seed_tags": [
+      "blues"
+    ],
+    "bio": "\"Roadhouse Blues\" is a blues-rock song written and recorded by the American rock band The Doors. The song, which appeared on the B-side of You Make Me Real, was first released as a single from the album Morrison Hotel in March 1970 and peaked at #50. The song quickly became a concert staple for the group, a live version appearing later on the posthumous album An American Prayer and that same version, which has been called \"probably one of the best live performances of any song\", again on In Concert and Greatest Hits."
+  },
+  {
+    "title": "Subwoofer Lullaby",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.11,
+      "new age": 0.01,
+      "soundtrack": 0.01,
+      "chill": 0.01,
+      "video game music": 0.01,
+      "modern classical": 0.01,
+      "vgm": 0.01,
+      "comfy synth": 0.01,
+      "forest": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "As the name suggests, “Subwoofer Lullaby” carries out its melody as soft and calming as an actual lullaby would entail, while also including glitches and reverb that an electronic device, like a subwoofer, would produce.\n\nEven more interesting is the description of the song that C418 listed on their website, stating that the inspiration for it was the thought of “a big speaker somewhere far far in a forest blasting this odd little melody”. Knowing the landscape of Minecraft, it’s not a mystery how this piece came to be included."
+  },
+  {
+    "title": "Mice on Venus",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.09,
+      "idm": 0.01,
+      "piano": 0.01,
+      "chill": 0.01,
+      "animals": 0.01,
+      "folk": 0.01,
+      "venus": 0.01,
+      "dream pop": 0.01,
+      "indie": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "The eleventh song on Minecraft - Volume Alpha. C418 details the name is a play on words of electronic band Mouse On Mars - \"[Mouse On Mars] is a definite inspiration for me, and this album directly. It’s a highly experimental German musician duo that has been super active in the late 90’s and early 2000’s and I obsessed over their work. The song started as a piano solo, but as game development went on, I added a kind of, uh, addendum to it. A little cheeky piece that kind of says, Minecraft is also quite silly.\""
+  },
+  {
+    "title": "Living Mice",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.02,
+      "minecraft": 0.02,
+      "modern classical": 0.02,
+      "vgm": 0.01,
+      "chillout": 0.01,
+      "life": 0.01,
+      "mice": 0.01,
+      "transcendental": 0.01,
+      "2011": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "“Living Mice,” or the opposite would be deadmau5, hah. Joel did help me a bit with making this album, so there’s that reference.\n\n— C418, from the Minecraft Volume Alpha website"
+  },
+  {
+    "title": "Minecraft",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.03,
+      "piano": 0.02,
+      "soundtrack": 0.02,
+      "chamber music": 0.01,
+      "neoclassical new age": 0.01,
+      "minecraft": 0.01,
+      "video game soundtrack": 0.01,
+      "swedish": 0.01,
+      "memories": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Key",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "soundtrack": 0.12,
+      "electronic": 0.02,
+      "indie": 0.01,
+      "electronica": 0.01,
+      "new age": 0.01,
+      "instrumental": 0.01,
+      "downtempo": 0.01,
+      "minimal": 0.01,
+      "video game music": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Haggstrom",
+    "artist": "C418",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.05,
+      "nostalgic": 0.02,
+      "video game music": 0.02,
+      "minecraft": 0.01,
+      "modern classical": 0.01,
+      "soundtrack": 0.01,
+      "childhood": 0.01,
+      "minimalism": 0.01,
+      "my girlfriend likes this": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "“Haggstrom“ is a song composed by C418 that plays in the Overworld and when the player is in Creative and Survival mode. \n\nMusically, is a cheerful, bright, hopeful-sounding melody being played on a kalimba (perhaps with some other chime instruments as well, such as a celesta or a glockenspiel), with a plucked bass and occasional string chords."
+  },
+  {
+    "title": "Xtal",
+    "artist": "Aphex Twin",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.86,
+      "idm": 0.45,
+      "chillout": 0.35,
+      "electronica": 0.11,
+      "ambient techno": 0.09,
+      "experimental": 0.05,
+      "beautiful": 0.01,
+      "techno": 0.01,
+      "instrumental": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "\"Xtal\" is the opening track on Aphex Twin’s album \"Selected Ambient Works 85–92.\" The composition features atmospheric synthesizers, heavily reverberated percussion, and sampled vocals from Donald Greig’s \"Evil at Play,\" creating an ethereal and immersive sound that sets the tone for the rest of the album. The vocal sample originates from \"Evil at Play,\" part of the \"Atmospheric – Vocal – Chappell AV Series\" recorded music library by S. Jeffries, M. Carewe, and D. Greig (1986). This sample is not credited in the album’s liner notes."
+  },
+  {
+    "title": "A Quick One Before the Eternal Worm Devours Connecticut",
+    "artist": "Have a Nice Life",
+    "tags": {
+      "ambient": 1.0,
+      "shoegaze": 0.65,
+      "ethereal": 0.33,
+      "psychedelic": 0.16,
+      "drone": 0.08,
+      "perfect": 0.05,
+      "post-rock": 0.05,
+      "lo-fi": 0.01,
+      "neofolk": 0.01,
+      "space rock": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "Have a Nice Life’s eight minute long opener to what is arguably their Magnum Opus–\"Deathconsciousness\". “A Quick One” can be either used in an alcoholic or sexual context, whereas “the Eternal Worm” is obviously a reference to death–likely caused by the fact that worms are commonly perceived as decomposers (when in fact they are dentrivores) in many ecosystems. The association between worms and death is also popularly referenced to in Edgar Allen Poe’s The Conqueror Worm-"
+  },
+  {
+    "title": "Poison Tree",
+    "artist": "Grouper",
+    "tags": {
+      "ambient": 1.0,
+      "slowcore": 0.18,
+      "drone": 0.12,
+      "melancholy": 0.05,
+      "poison": 0.03,
+      "cool": 0.01,
+      "experimental": 0.01,
+      "minimal": 0.01,
+      "sad": 0.01,
+      "dark ambient": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "Based off a poem by William Blake called ‘A Poison Tree’. The poem focuses on the emotion of anger and the consequences for our relationships should that anger be suppressed.\n\nIn the poem, the speaker tells of how he talked to a friend about his anger and everything was fine but with an enemy, he could not do so and kept the anger inside. It began to grow, eventually becoming a metaphorical tree with poisonous fruit.\n\nThe enemy or foe ends up under the tree, destroyed by the speaker’s pent-up anger."
+  },
+  {
+    "title": "#3",
+    "artist": "Aphex Twin",
+    "tags": {
+      "ambient": 1.0,
+      "electronic": 0.36,
+      "beautiful": 0.17,
+      "rhubarb": 0.11,
+      "how olivia makes me feel": 0.03,
+      "selected": 0.03,
+      "dub": 0.03,
+      "im marrying olivia": 0.01,
+      "olivia is 1": 0.01,
+      "ill play for my kids": 0.01
+    },
+    "seed_tags": [
+      "ambient"
+    ],
+    "bio": "This tune, like most other tunes from Selected Ambient Works Volume II, has a fan name by Greg Eden based on pictures on the album's artwork. This one is called \"Rhubarb\"."
+  },
+  {
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "tags": {
+      "synthwave": 1.0,
+      "synthpop": 0.94,
+      "pop": 0.51,
+      "2019": 0.37,
+      "the weeknd": 0.12,
+      "2010s": 0.12,
+      "electropop": 0.12,
+      "-1001740215468": 0.03,
+      "synth-pop": 0.03,
+      "2020s": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"Blinding Lights\" is a song by singer-songwriter The Weeknd, it released on November 29, 2019 as the second single to his fourth album, After Hours (2020). It released 2 days after the album's lead single Heartless. It is a synth-pop, electropop, dance-pop, new wave, and synthwave track, which lyrically addresses the importance of a partner, and the desire to see them at night. It was written by Weeknd, Max Martin, Oscar Holter, Belly, and DaHeala, while being produced by the former 3."
+  },
+  {
+    "title": "Resonance",
+    "artist": "Home",
+    "tags": {
+      "synthwave": 1.0,
+      "chillwave": 0.83,
+      "vaporwave": 0.35,
+      "chillsynth": 0.2,
+      "electronic": 0.07,
+      "chillout": 0.01,
+      "instrumental": 0.01,
+      "indietronica": 0.01,
+      "dreamwave": 0.01,
+      "2014": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"Resonance\" is a chillwave song produced by HOME. Released originally in 2014, the song would gain recognition due to its initial use on Vine, before seeing widespread use in mashups and related trends.\n\nEchoing traits of the vaporwave genre, “Resonance“ by Home is notable for being one of the first songs to be associated with the mashup genre simpsonwave, with a clip of the song being viewed over 22 million times in a Vine."
+  },
+  {
+    "title": "I CAN'T STOP ME",
+    "artist": "TWICE",
+    "tags": {
+      "k-pop": 1.0,
+      "synthwave": 1.0,
+      "synthpop": 0.46,
+      "kpop": 0.17,
+      "electropop": 0.04,
+      "retro": 0.04,
+      "disco": 0.04,
+      "pop": 0.01,
+      "retro pop": 0.01,
+      "soty": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"I CAN'T STOP ME\" is the title track off  TWICE's second studio album, EYES WIDE OPEN.\n\nThe music video was released on October 26, 2020, along with the album."
+  },
+  {
+    "title": "Apple",
+    "artist": "Charli xcx",
+    "tags": {
+      "electropop": 1.0,
+      "synthpop": 1.0,
+      "dance-pop": 0.66,
+      "synthwave": 0.48,
+      "pop": 0.17,
+      "brat": 0.06,
+      "electronic": 0.06,
+      "2024": 0.02,
+      "my top songs": 0.01,
+      "dance": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "“Apple” is the eleventh track on Charli XCX’s sixth studio album, BRAT, releasing on June 7, 2024.\n\nOn September 8, 2023, Charli posted a photo of a notebook with lyrics to “Apple” (called “The Apple” at the time).\n\nOn April 2, 2024, Charli announced the song and confirmed that it would appear on BRAT via a voice memo sent to a small number of fans.\n\nThis is the second official coproducer credit linked to Charli XCX, with “In The City”, a song featuring Sam Smith, released in October 19, 2023 being the first one."
+  },
+  {
+    "title": "In Your Eyes",
+    "artist": "The Weeknd",
+    "tags": {
+      "synthpop": 1.0,
+      "synthwave": 1.0,
+      "pop": 0.42,
+      "2020": 0.42,
+      "new wave": 0.12,
+      "canadian": 0.05,
+      "dance": 0.05,
+      "rnb": 0.02,
+      "the weeknd": 0.02,
+      "canada": 0.02
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"In Your Eyes\" is a song by Canadian singer-songwriter The Weeknd, released as the fourth single from his fourth studio album, After Hours (2020). The track was officially sent to contemporary hit radio on March 24, 2020, though it had been available as part of the album released four days earlier. The Weeknd co-wrote and co-produced the song alongside Max Martin and Oscar Holter, with additional writing credits going to Belly. The original studio version features Wojtek Goral on alto saxophone"
+  },
+  {
+    "title": "How Do I Make You Love Me?",
+    "artist": "The Weeknd",
+    "tags": {
+      "synthpop": 1.0,
+      "synthwave": 0.39,
+      "rnb": 0.09,
+      "electronic": 0.09,
+      "electro": 0.02,
+      "freestyle": 0.02,
+      "dance": 0.02,
+      "italo-disco": 0.01,
+      "alternative rnb": 0.01,
+      "space disco": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "On “How Do I Make You Love Me?”, The Weeknd enters the dance-pop genre, lamenting over his lover and questioning what he has to do for their relationship to last.\n\nThe song marks the second official collaboration between Abel and the popular Swedish DJ group, Swedish House Mafia, after their 2021 release, “Moth to a Flame”. They have further collaborated together on another track from Dawn FM, “Sacrifice”, as well as on the remix of that same track."
+  },
+  {
+    "title": "Take My Breath",
+    "artist": "The Weeknd",
+    "tags": {
+      "synthpop": 1.0,
+      "pop": 0.6,
+      "nu-disco": 0.4,
+      "synthwave": 0.4,
+      "the weeknd": 0.1,
+      "disco": 0.1,
+      "dance-pop": 0.07,
+      "2021": 0.02,
+      "2020s": 0.02,
+      "electronic": 0.01
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"Take My Breath\" is a song by Canadian singer The Weeknd. It was released on August 6, 2021, as the lead single from his fifth studio album Dawn FM. A portion of the song's instrumental was first teased by The Weeknd on social media platforms on August 2, 2021.\n\nA disco, dance-pop, funk, and synth-wave track with psychedelic elements, \"Take My Breath\" was met with widespread critical acclaim for the Weeknd's vocals and its production, which was influenced by the beats and synthesizers of the 1980s."
+  },
+  {
+    "title": "Is It Over Now? (Taylor's Version) (From the Vault)",
+    "artist": "Taylor Swift",
+    "tags": {
+      "synthpop": 1.0,
+      "synthwave": 1.0,
+      "pop": 0.29,
+      "electropop": 0.29,
+      "break-up": 0.15,
+      "adult contemporary": 0.15,
+      "masterpiece": 0.15,
+      "julia mofada": 0.04,
+      "from the vault": 0.04,
+      "us number one": 0.04
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": "\"Is It Over Now?\" is a song by American singer-songwriter Taylor Swift. It is a previously unreleased \"From the Vault\" track from her fourth re-recorded album, 1989 (Taylor's Version)  (2023). Republic Records released \"Is It Over Now?\" to US contemporary hit radio stations on October 31, 2023.\n\nWritten and produced by Swift and Jack Antonoff, \"Is It Over Now?\" is an electropop song built around energetic drums, retro synthesizers, sparse production elements and an idiosyncratic vocal sample."
+  },
+  {
+    "title": "REDRED",
+    "artist": "CORTIS",
+    "tags": {
+      "chiptune": 1.0,
+      "electroclash": 1.0,
+      "pop rap": 0.66,
+      "synthwave": 0.66,
+      "cortis": 0.33,
+      "soty": 0.08,
+      "k-pop": 0.08,
+      "redred": 0.02,
+      "song of the year": 0.02,
+      "julia mofada": 0.02
+    },
+    "seed_tags": [
+      "synthwave"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Sofia",
+    "artist": "Clairo",
+    "tags": {
+      "indie pop": 1.0,
+      "pop": 0.39,
+      "indie": 0.17,
+      "bedroom pop": 0.17,
+      "dream pop": 0.05,
+      "alternative pop": 0.05,
+      "love": 0.02,
+      "synthpop": 0.01,
+      "names of people": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "“Sofia” is the seventh track and third single from Clairo’s album, Immunity. “Sofia” is about Clairo’s first crushes on women such as director Sofia Coppola or actress Sofia Vergara. In this song she talks about a period of time where she was discovering her sexuality."
+  },
+  {
+    "title": "Space Song",
+    "artist": "Beach House",
+    "tags": {
+      "dream pop": 1.0,
+      "indie pop": 0.71,
+      "indie": 0.18,
+      "neo-psychedelia": 0.04,
+      "ethereal wave": 0.02,
+      "ethereal": 0.01,
+      "psychedelic": 0.01,
+      "rock": 0.01,
+      "sun and moon and stars and outer space": 0.01,
+      "2015": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Space Song\" is a song of reassurance and connection - a reminder that there is hope to be found in even the darkest moments and that love and support can be found to bring you back to a sense of peace, comfort and unity. Despite the pain and uncertainty of life, the song recognizes the importance of companionship and of finding a space, physically or metaphorically, to support one another. The chorus \"Fall back into place\" is a call to not give up, but to search for connection, understanding and solace even in uncertain times."
+  },
+  {
+    "title": "Out of My League",
+    "artist": "Fitz and the Tantrums",
+    "tags": {
+      "indie pop": 1.0,
+      "indie": 0.64,
+      "music choice: alternative": 0.16,
+      "alternative": 0.16,
+      "10s": 0.05,
+      "2013": 0.03,
+      "rock": 0.01,
+      "pop": 0.01,
+      "romantic lyrics": 0.01,
+      "punk influences": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Out of My League\" is a song recorded by the American band Fitz and The Tantrums. The song is the lead single from the band's second studio album, More Than Just a Dream. \"Out of My League\" was released as a single on February 7, 2013\n\n\n\nThe music video for \"Out of My League,\" which was directed by Jordan Bahat and choreographed by Candice Love, was released on April 22, 2013, via VH1.com and MTV.com. The video utilizes Kinect camera mapping to produce kaleidoscopic and duplicated visual effects."
+  },
+  {
+    "title": "There Is a Light That Never Goes Out - 2011 Remaster",
+    "artist": "The Smiths",
+    "tags": {
+      "jangle pop": 1.0,
+      "indie pop": 0.58,
+      "post-punk": 0.1,
+      "rock": 0.05,
+      "indie": 0.03,
+      "alternative rock": 0.03,
+      "new wave": 0.03,
+      "chamber pop": 0.01,
+      "pop": 0.01,
+      "indie rock": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "The Smiths' classic “There Is a Light That Never Goes Out” is a sacred song by now, one that makes fans across the globe join hands and mope together.\n\nThe song was the second single off of The Smiths' 1986 \"The Queen Is Dead\" album (although released as a single six years after the album was released).\n\nThe song became The Smiths' second song to top BBC Radio One DJ John Peel’s Festive Fifty poll in his 1986 edition. As a single, the song reached number 25 on the UK Singles Chart."
+  },
+  {
+    "title": "Bags",
+    "artist": "Clairo",
+    "tags": {
+      "indie pop": 1.0,
+      "bedroom pop": 1.0,
+      "dream pop": 0.48,
+      "indie rock": 0.34,
+      "pop": 0.11,
+      "indie": 0.06,
+      "alternative pop": 0.03,
+      "wsum 91.7 fm madison": 0.01,
+      "alternative rock": 0.01,
+      "aurora": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Bags\" is the first single from Clairo's album \"Immunity\", released on August 2, 2019. The song was inspired by her first experiences with a girl. Clairo says her voice was \"shitty\" because she was sick when recording. She got the idea to write this song after her friend told her to write a song about her after listening to \"Motion Sickness\" by Phoebe Bridgers on repeat. This single features co-production from Rostam, a producer that was a member of Vampire Weekend until January 2016"
+  },
+  {
+    "title": "Pumped Up Kicks",
+    "artist": "Foster the People",
+    "tags": {
+      "indie": 1.0,
+      "indie pop": 0.72,
+      "catchy": 0.26,
+      "summer": 0.26,
+      "happy": 0.12,
+      "alternative": 0.06,
+      "pop": 0.06,
+      "foster the people": 0.02,
+      "indie rock": 0.02,
+      "2011": 0.01
+    },
+    "seed_tags": [
+      "happy",
+      "indie pop"
+    ],
+    "bio": "\"Pumped Up Kicks\" is a song by indie-pop band Foster the People. It was released as the band's debut single on September 14, 2010, and the following year was included on their EP Foster the People and their debut album, Torches. \"Pumped Up Kicks\" became the group's breakthrough hit and was one of the most popular songs of 2011. The song was written and recorded by frontman Mark Foster while he was working as a commercial jingle writer. Contrasting with the upbeat musical composition"
+  },
+  {
+    "title": "Diet Mountain Dew",
+    "artist": "Lana Del Rey",
+    "tags": {
+      "indie": 1.0,
+      "indie pop": 0.94,
+      "female vocalists": 0.52,
+      "pop": 0.51,
+      "lana del rey": 0.17,
+      "alternative": 0.09,
+      "lana": 0.06,
+      "walking the streets at night with your headphones on": 0.02,
+      "poprock": 0.01,
+      "love": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Diet Mountain Dew\" is a story of a dysfunctional relationship between two lovers that is ultimately doomed to fail. The narrator is aware of the negative consequences an unhealthy relationship can bring, but they also find themselves helplessly drawn to the other person.The chorus highlights the juxtaposition of the relationship and produces a craving for the unattainable person and place. The narrator desires the person in spite of knowing that it's not a good idea and fantasizes about the future of this relationship."
+  },
+  {
+    "title": "National Anthem",
+    "artist": "Lana Del Rey",
+    "tags": {
+      "pop": 1.0,
+      "indie pop": 1.0,
+      "indie": 0.65,
+      "female vocalists": 0.53,
+      "lana del rey": 0.12,
+      "love at first listen": 0.11,
+      "alternative": 0.08,
+      "trip hop": 0.02,
+      "sexy": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"National Anthem\" is the fifth single from Lana Del Rey's official debut album, \"Born to Die\". Released digitally on July 6, 2012, \"National Anthem\" romanticizes a life of excessive wealth, decadent luxury, and the glamour of extreme power. Touching on a secret romance with a rich, powerful partner, the track incorporates idealization of the American elite and implications of a darker reality, as well as the sentiment that in the end, only overt gestures of wealth matter."
+  },
+  {
+    "title": "Buzzcut Season",
+    "artist": "Lorde",
+    "tags": {
+      "indie pop": 1.0,
+      "pop": 0.89,
+      "art pop": 0.49,
+      "electronic": 0.49,
+      "indietronica": 0.2,
+      "indie": 0.17,
+      "female vocalists": 0.06,
+      "lorde": 0.02,
+      "love at first listen": 0.02,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "“Buzzcut Season” is about teenagers being driven crazy by the darkness of war. Though the song is sung in a calm, happy manner, the real meaning is quite dark. It is about living in a nice place and being unaware of all the turmoil of war.\n\nThe title, “Buzzcut Season,” refers to the buzzcuts all military soldiers are required to have."
+  },
+  {
+    "title": "Tongue Tied",
+    "artist": "Grouplove",
+    "tags": {
+      "indie": 1.0,
+      "indie pop": 0.6,
+      "indie rock": 0.38,
+      "alternative": 0.33,
+      "rock": 0.11,
+      "hipster indie": 0.09,
+      "10s": 0.05,
+      "pop": 0.01,
+      "happy": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Tongue Tied\" is a song by American indie rock band Grouplove, featured on their debut studio album \"Never Trust a Happy Song\". The song was released as the second single from the album on September 2, 2011. It was featured in an Apple iPod Touch commercial in 2011. On June 18, 2012, \"Tongue Tied\" reached the number-one position on the Billboard Alternative Songs chart, becoming their first number-one single. In May 2012, the song was covered by Fox television series Glee in the season 3 episode \"Nationals\"."
+  },
+  {
+    "title": "Shut Up and Dance",
+    "artist": "Walk the Moon",
+    "tags": {
+      "indie pop": 1.0,
+      "pop": 0.81,
+      "rock": 0.42,
+      "dance": 0.24,
+      "pop rock": 0.08,
+      "american": 0.08,
+      "indie": 0.05,
+      "2014": 0.02,
+      "2010s": 0.02,
+      "alternative": 0.02
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Shut Up and Dance\" (stylized as \"SHUT UP + DANCE\") is a song by American rock band Walk the Moon for their second studio album Talking Is Hard (released in 2014). The song was written by band members and songwriters Ben Berger and Ryan McMahon. The song is based on an experience frontman Nicholas Petricca had at a Los Angeles nightclub. His girlfriend invited him to dance, inspiring the title. Petricca envisioned the song as an anthem for letting go of frustration and having fun."
+  },
+  {
+    "title": "Team",
+    "artist": "Lorde",
+    "tags": {
+      "pop": 1.0,
+      "indie pop": 0.8,
+      "synthpop": 0.45,
+      "electronic": 0.38,
+      "indie": 0.1,
+      "2013": 0.1,
+      "lorde": 0.09,
+      "female vocalists": 0.01,
+      "electropop": 0.01,
+      "indietronica": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Team\" is a song that celebrates the power of community and unity. It speaks to the idea that together we are stronger than we could ever be alone. The song encourages listeners to embrace their individuality and make connections with those around them. It promotes positivity and support for one another, noting that even in the darkest of times, we can rely on each other for support. The chorus of the song states, \"We live in cities you'll never see on-screen / Not very pretty"
+  },
+  {
+    "title": "A World Alone",
+    "artist": "Lorde",
+    "tags": {
+      "indie pop": 1.0,
+      "indietronica": 0.79,
+      "pop": 0.49,
+      "minimal pop": 0.45,
+      "electronic": 0.19,
+      "indie": 0.09,
+      "art pop": 0.09,
+      "electropop": 0.02,
+      "alt-pop": 0.01,
+      "lorde": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"A World Alone\" was written by Lorde (credited under Ella Yelich O'Connor) and Joel Little. It contains a \"roaring dance beat\". Lyrically the song depicts a world \"which is composed of haters, existential musings, endless Internet chatter and the one person with whom [one] can escape all the judgments.\"\n\nThe closing lyric to this song (and to the album overall), \"Let 'em talk\" can be related to the opening lyric of the album, \"Don't you think that it's boring how people talk?\" in Tennis Court."
+  },
+  {
+    "title": "Cool Kids",
+    "artist": "Echosmith",
+    "tags": {
+      "indie pop": 1.0,
+      "pop": 0.68,
+      "2014": 0.28,
+      "alternative rock": 0.13,
+      "love at first listen": 0.09,
+      "pop rock": 0.06,
+      "female vocalists": 0.03,
+      "2010s": 0.01,
+      "american": 0.01,
+      "2013": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "\"Cool Kids\" is the debut single song by American indie pop band Echosmith from their 2013 debut studio album \"Talking Dreams\". The song was written by Echosmith, Jeffery David, and Jesiah Dzwonek. It was produced by Mike Elizondo, with additional production on the radio edit by Rob Cavallo. \"Cool Kids\" was originally released on May 31, 2013, as the iTunes Store Single of the Week and officially impacted United States radio the following year. The song subsequently became a sleeper hit"
+  },
+  {
+    "title": "Not Allowed",
+    "artist": "TV Girl",
+    "tags": {
+      "indie pop": 1.0,
+      "neo-psychedelia": 0.69,
+      "hypnagogic pop": 0.29,
+      "indie": 0.16,
+      "melodic": 0.04,
+      "soft": 0.04,
+      "danceable": 0.04,
+      "moderate": 0.01,
+      "spoken": 0.01,
+      "tiktok": 0.01
+    },
+    "seed_tags": [
+      "indie pop"
+    ],
+    "bio": "“Not Allowed” is the fifth track of the album Who Really Cares by TV Girl. It features samples of the tracks “You Suck,” “Not Allowed,” “Fuck Yourself,” and “Sue Your Friends” by The Yeastie Girlz.\n\nThe song presents the story of a man’s one-sided infatuation with an unnamed girl who does not return his feelings because she is in love with someone else. It is implied that the singer and the girl have been in a relationship before, but why it failed is unreliably narrated by the scorned party."
+  },
+  {
+    "title": "Knock Knock",
+    "artist": "Mac Miller",
+    "tags": {
+      "chill": 1.0,
+      "mac miller": 0.72,
+      "mac miller - knock knock": 0.3,
+      "hip-hop": 0.23,
+      "good shit": 0.12,
+      "rap": 0.09,
+      "makes me smile": 0.03,
+      "thumbs up": 0.01,
+      "swagger": 0.01,
+      "east coast": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "With an earworm sample from Linda Scott’s “I’ve Told Every Little Star,” the lead single from Mac Miller’s mixtape, K.I.D.S., peaked at #88 on the Hot 100 after getting a boost in popularity when HBO’s 24/7 Flyers/Rangers: Road to the NHL Winter Classic revealed that the Flyers used it as a victory song.\n\nMusic video director Rex Arrow provided some background information on “Knock Knock”:\n\n\"When Malcolm first played me the track, we both kind of jumped to ‘It would be cool to do something that was kind of a throwback."
+  },
+  {
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "tags": {
+      "indie": 1.0,
+      "alternative": 0.41,
+      "chill": 0.24,
+      "summer": 0.18,
+      "can't stop listening": 0.08,
+      "indie rock": 0.07,
+      "alternative rock": 0.05,
+      "indie pop": 0.01,
+      "2013": 0.01,
+      "rock": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "“Sweater Weather” is the lead single from The Neighbourhood’s debut EP I'm Sorry… and also features on their debut full-length album I Love You.\n\n“Sweater Weather” is one of The Neighbourhood’s most successful tracks, peaking at #14 on the Billboard Hot 100 charts in December 2013 and spent 11 weeks at #1 on the Alternative charts. The music video for the track reached 100 million views in December 2015, when the video was merely two years old."
+  },
+  {
+    "title": "Doin' Time",
+    "artist": "Sublime",
+    "tags": {
+      "reggae": 1.0,
+      "ska": 0.77,
+      "chill": 0.43,
+      "90s": 0.41,
+      "alternative": 0.15,
+      "summer": 0.12,
+      "sublime": 0.08,
+      "chillout": 0.02,
+      "rock": 0.02,
+      "summertime": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "\"Doin' Time\" is a song by American band Sublime for their self-titled third album. The lyrics tell of a cheating girlfriend, whose infidelities and poor treatment of her lover makes him feel like he is in prison. It was released as a single on November 25, 1997; the disc contained alternate versions of the song by Wyclef Jean and the Pharcyde. Additional versions appeared on the post-Bradley Nowell compilation album Second-hand Smoke and several bootlegs, including one with Snoop Dogg."
+  },
+  {
+    "title": "Babydoll",
+    "artist": "Dominic Fike",
+    "tags": {
+      "chill": 1.0,
+      "alternative": 1.0,
+      "bmson": 0.66,
+      "indie": 0.17,
+      "pop": 0.08,
+      "indie pop": 0.08,
+      "alternative pop": 0.08,
+      "indie rock": 0.02,
+      "supernoobs bm": 0.02
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "\"Babydoll\" is the third track from Dominic Fike’s debut EP “Don’t Forget About Me, Demos”, released through Columbia Records on October 16, 2018. The track follows from Fike's point of view, where he talks to his romantic interest nicknamed \"babydoll\" and offers gestures of love. However, the song is also a reflection of Fike's upbringing with the absence of his parents; his father wasn't around for much of his youth, and his mom was in-and-out of jail from drug charges."
+  },
+  {
+    "title": "Upside Down",
+    "artist": "Jack Johnson",
+    "tags": {
+      "acoustic": 1.0,
+      "singer-songwriter": 0.5,
+      "jack johnson": 0.28,
+      "chill": 0.25,
+      "soundtrack": 0.08,
+      "pop": 0.05,
+      "mellow": 0.05,
+      "chillout": 0.01,
+      "happy": 0.01,
+      "male vocalists": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "\"Upside Down\" is a song written, co-produced, and performed by Jack Johnson for the 2006 animated film Curious George. It is the first track and first single from the soundtrack album Sing-A-Longs and Lullabies for the Film Curious George, which was released in February 2006.\n\nIt peaked at #38 on the Billboard Hot 100 and was Johnson's only US Top 40 hit until \"You and Your Heart\" in 2010. Released as a single in the UK on May 22, 2006, it debuted at #45 in the UK Singles Chart the day before its physical release via download sales alone."
+  },
+  {
+    "title": "Nightcall",
+    "artist": "Kavinsky",
+    "tags": {
+      "electronic": 1.0,
+      "sexy": 0.33,
+      "chill": 0.21,
+      "electro": 0.19,
+      "drive": 0.09,
+      "synthwave": 0.06,
+      "synthpop": 0.03,
+      "dark": 0.01,
+      "french": 0.01,
+      "mellow": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "Nightcall is a song by French electro house artist Kavinsky, released as a single in 2010. It was produced with Daft Punk's Guy-Manuel de Homem-Christo and mixed by electronic artist SebastiAn. The song was performed live at the closing ceremony of the Paris Olympics in August 2024 and featured Belgian singer Angèle on lead vocals as well as French band Phoenix.\n\nThe 2010 single features Lovefoxxx, lead singer of Brazilian band CSS, on vocals and includes remixes by Xavier de Rosnay, Jackson and His Computerband and Breakbot."
+  },
+  {
+    "title": "Lovesong",
+    "artist": "beabadoobee",
+    "tags": {
+      "chill": 1.0,
+      "love": 0.44,
+      "indie": 0.07,
+      "alternative": 0.07,
+      "dream pop": 0.04,
+      "sad": 0.04,
+      "indie pop": 0.04,
+      "emotional": 0.01,
+      "art pop": 0.01,
+      "spacey": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Better Together",
+    "artist": "Jack Johnson",
+    "tags": {
+      "acoustic": 1.0,
+      "jack johnson": 0.54,
+      "chill": 0.32,
+      "singer-songwriter": 0.31,
+      "mellow": 0.13,
+      "love": 0.05,
+      "chillout": 0.04,
+      "relaxing": 0.01,
+      "pop": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "\"Better Together\" is a song written and performed by Jack Johnson. It is the first track on Johnson's album In Between Dreams, which was released in February 2005. \"Better Together\" was released as a single in January 2006. It charted at #24 in the United Kingdom."
+  },
+  {
+    "title": "James Joint",
+    "artist": "Rihanna",
+    "tags": {
+      "rnb": 1.0,
+      "chill": 0.64,
+      "r&b": 0.24,
+      "rihanna": 0.24,
+      "synth funk": 0.12,
+      "alternative rnb": 0.12,
+      "pop soul": 0.12,
+      "james fauntleroy": 0.02,
+      "vaporwave": 0.02,
+      "r8": 0.02
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "\"James Joint\" is a song about the intoxicating allure of forbidden pleasure and the desire to live in the moment with someone who shares the same wild spirit. It speaks to the impulsivity and passion of young love and the desire to break free from societal norms and expectations. It is named after one of Rihanna’s co-writers, James Fauntleroy. He confirmed on Twitter that the track was named for him."
+  },
+  {
+    "title": "Sitting, Waiting, Wishing",
+    "artist": "Jack Johnson",
+    "tags": {
+      "acoustic": 1.0,
+      "singer-songwriter": 0.66,
+      "chill": 0.35,
+      "jack johnson": 0.34,
+      "mellow": 0.15,
+      "pop": 0.06,
+      "chillout": 0.05,
+      "folk": 0.02,
+      "rock": 0.01,
+      "alternative": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "idfc",
+    "artist": "blackbear",
+    "tags": {
+      "chill": 1.0,
+      "alternative rnb": 1.0,
+      "rnb": 0.29,
+      "american": 0.29,
+      "blackbear": 0.15,
+      "ambient": 0.04,
+      "chillout": 0.04,
+      "pop rap": 0.01,
+      "gloomy": 0.01,
+      "love at first listen": 0.01
+    },
+    "seed_tags": [
+      "chill"
+    ],
+    "bio": "On the standout and lead single off of his album deadroses, “idfc“ details blackbear’s complex feelings for a girl. Even though he has feelings for her, he acts like he doesn’t care about all of her mistakes, when in reality they hurt him deep inside. This girl is likely classified as a “player“ or “slut“ given the descriptions bear gives, but despite this, bear fell for her, only for her to break his heart."
+  },
+  {
+    "title": "Send Me On My Way",
+    "artist": "Rusted Root",
+    "tags": {
+      "happy": 1.0,
+      "alternative": 0.51,
+      "90s": 0.28,
+      "summer": 0.27,
+      "rusted root": 0.13,
+      "matilda": 0.11,
+      "rock": 0.07,
+      "folk": 0.02,
+      "soundtrack": 0.02,
+      "ice age": 0.02
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "Rusted Root's \"Send Me On My Way\", which hit No. 72 on the Billboard Hot 100 in 1995, is its most commercially popular song. It was used on the soundtracks of Matilda; Ice Age; Pie in the Sky; Race the Sun; YTV Canada's Are We There Yet?: World Adventure; and the Boy Scouts of America, Order of the Arrow Philmont Trail Crew promotional video that was released in the late 1990s. Parts of the song have also been used on the television shows Party of Five, Homicide, Chuck, New Girl and in a 2011 Enterprise Rent-A-Car commercial."
+  },
+  {
+    "title": "Dancing in the Moonlight",
+    "artist": "Toploader",
+    "tags": {
+      "pop": 1.0,
+      "happy": 0.84,
+      "indie": 0.35,
+      "britpop": 0.33,
+      "british": 0.14,
+      "cover": 0.1,
+      "rock": 0.07,
+      "toploader": 0.01,
+      "dance": 0.01,
+      "90s": 0.01
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "Toploaders biggest and most enduring single is originally a cover from the band King Harvest"
+  },
+  {
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "tags": {
+      "acoustic": 1.0,
+      "happy": 0.68,
+      "singer-songwriter": 0.42,
+      "love": 0.37,
+      "chill": 0.15,
+      "pop": 0.12,
+      "jason mraz": 0.1,
+      "mellow": 0.02,
+      "chillout": 0.02,
+      "male vocalists": 0.02
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "\"I'm Yours\" is a song written and recorded by American singer-songwriter Jason Mraz, released in 2008 as the first single from his third studio album \"We Sing. We Dance. We Steal Things.\". The song was originally released on a limited edition EP called \"Extra Credit\" as a demo in 2005 to promote his second studio album \"Mr. A–Z\". It was performed in his 2004 and 2005 gigs and already became a crowd favorite before its release. \"I'm Yours\" was nominated for Song of the Year and Best Male Pop Vocal Performance at the 51st Grammy Awards."
+  },
+  {
+    "title": "Hey, Soul Sister",
+    "artist": "Train",
+    "tags": {
+      "pop": 1.0,
+      "rock": 0.8,
+      "happy": 0.46,
+      "upbeat": 0.35,
+      "train": 0.11,
+      "catchy": 0.11,
+      "love": 0.08,
+      "alternative rock": 0.02,
+      "alternative": 0.02,
+      "male vocalists": 0.01
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "First single off Train's 2009 album Save Me San Francisco. \n\nAccording to Billboard, the song is “about a woman who's got all the right moves.” (Source Hey Soul Sister Songfacts)\n\n Written and produced by the Norwegians Espen Lind and Amund Bjørklund who also wrote/produced Beyonces monster hit “Irreplaceable”"
+  },
+  {
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "tags": {
+      "classic rock": 1.0,
+      "70s": 0.77,
+      "rock": 0.42,
+      "happy": 0.28,
+      "pop": 0.12,
+      "elo": 0.05,
+      "british": 0.05,
+      "symphonic rock": 0.01,
+      "progressive rock": 0.01,
+      "upbeat": 0.01
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "\"Mr. Blue Sky\" is a song by the rock group Electric Light Orchestra.\n\nThe song forms the fourth and last track on the \"Concerto for a Rainy Day\" suite on side three of the original two-LP set. The song features a heavily vocoded voice singing the phrase \"Mister Blue Sky\", (from 2:23 to 2:39, or from 2:20 to 2:34 on the 30th anniversary CD). Although the ending vocoded voice may sound like \"Mister Blue Sky-yi\", it is actually \"Please turn me over\" as it is the end of side three, and the listener is instructed to flip the LP over."
+  },
+  {
+    "title": "Accidentally in Love",
+    "artist": "Counting Crows",
+    "tags": {
+      "rock": 1.0,
+      "soundtrack": 0.99,
+      "love": 0.46,
+      "happy": 0.44,
+      "shrek": 0.16,
+      "alternative rock": 0.1,
+      "pop": 0.08,
+      "counting crows": 0.02,
+      "pop rock": 0.01,
+      "fun": 0.01
+    },
+    "seed_tags": [
+      "happy"
+    ],
+    "bio": "The song was featured in the opening sequence of Shrek 2.\n\n\"Accidentally in Love\" was nominated for the Academy Award for Best Original Song in 2004. Counting Crows also performed the song at the ceremony but did not win the award. The song also received nominations for the Golden Globe Award for Best Original Song and the Grammy Award for Best Song Written for a Motion Picture, Television or Other Visual Media."
+  },
+  {
+    "title": "Runaway Baby",
+    "artist": "Bruno Mars",
+    "tags": {
+      "pop": 1.0,
+      "bruno mars": 0.56,
+      "rnb": 0.33,
+      "energetic": 0.29,
+      "rock": 0.11,
+      "pop rock": 0.06,
+      "soul": 0.02,
+      "funk": 0.01,
+      "bouncy": 0.01,
+      "r&b": 0.01
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": "“Runaway Baby” talks about Bruno’s great ability of ‘womanizing’, although he is trying to warn this girl away from him, because once they have sex and she wants more from him than just one night-stand, she is going to be hugely disappointed as he is not looking for anything serious."
+  },
+  {
+    "title": "Running Wild",
+    "artist": "Jin",
+    "tags": {
+      "energetic": 1.0,
+      "jin": 0.56,
+      "running wild": 0.37,
+      "guapo": 0.37,
+      "silver voice": 0.08,
+      "happy": 0.08,
+      "amazing": 0.02,
+      "my top songs": 0.01,
+      "seokjin": 0.01,
+      "mundial": 0.01
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": "\"‘Running Wild”  is the opening track of Jin’s debut solo album “Happy” Co-produced and co-written by Gary Barlow, the song sets the tone for the album with its lively, optimistic vibe. It’s the most bot-scrobbled song as of February 2025."
+  },
+  {
+    "title": "No Hands (feat. Roscoe Dash & Wale)",
+    "artist": "Waka Flocka Flame",
+    "tags": {
+      "hip hop": 1.0,
+      "hip-hop": 1.0,
+      "tom joad": 0.66,
+      "energetic": 0.37,
+      "maggie": 0.19,
+      "play this so loud you wake the dead": 0.19,
+      "every tag that says i love this song": 0.19,
+      "scream at the top of my lungs": 0.06,
+      "dancing around in the house with little on": 0.03,
+      "dance musik": 0.03
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Rude Buster",
+    "artist": "Toby Fox",
+    "tags": {
+      "energetic": 1.0,
+      "instrumental": 1.0,
+      "rock": 0.17,
+      "hiphop": 0.17,
+      "rnb": 0.08,
+      "pop": 0.08,
+      "soundtrack": 0.08,
+      "hi-nrg": 0.02,
+      "good music": 0.02,
+      "game soundtrack": 0.02
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": ""
+  },
+  {
+    "title": "Run the World (Girls)",
+    "artist": "Beyoncé",
+    "tags": {
+      "rnb": 1.0,
+      "dance": 0.79,
+      "powerful": 0.4,
+      "pop": 0.39,
+      "beyonce": 0.19,
+      "energetic": 0.16,
+      "female vocalists": 0.12,
+      "r&b": 0.02,
+      "flop": 0.02,
+      "power song": 0.02
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": "Beyoncé's first single from her fourth solo album was this club track, which samples the martial drum beat from dancehall duo Major Lazer's 2009 track, \"Pon De Floor\". Diddy Dirty Money's \"Ass On The Floor\" also borrowed from the same song.\n\nStill according to the Run The World (Girls) Songfacts, The-Dream wrote the lyrics for this women's empowerment anthem. They find Beyoncé singing the praises of ladies who are \"smart enough to make these millions/ Strong enough to bear the children/ Then get back to business."
+  },
+  {
+    "title": "Cracker Island (feat. Thundercat)",
+    "artist": "Gorillaz",
+    "tags": {
+      "electropop": 1.0,
+      "new rave": 1.0,
+      "funk": 0.29,
+      "electronic": 0.16,
+      "electro": 0.08,
+      "energetic": 0.08,
+      "synth funk": 0.04,
+      "pop": 0.01,
+      "dance pop": 0.01,
+      "groovy": 0.01
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": "\"Cracker Island\" is Gorillaz' first single since their \"Meanwhile\" EP released in 2021. The song debuted live earlier in 2022, featuring Thundercat.\n\nOn June 8, 2022, Gorillaz posted a short clip that featured each cartoon member alongside the caption: \n\n“Cracker Island is coming…” and the hashtag #thelastcult."
+  },
+  {
+    "title": "The New Workout Plan",
+    "artist": "Kanye West",
+    "tags": {
+      "hip-hop": 1.0,
+      "rap": 0.65,
+      "kanye west": 0.32,
+      "hip hop": 0.29,
+      "hilarious": 0.05,
+      "energetic": 0.04,
+      "funny": 0.02,
+      "pop rap": 0.01,
+      "brilliant": 0.01,
+      "catchy": 0.01
+    },
+    "seed_tags": [
+      "energetic"
+    ],
+    "bio": "This song speaks to all of the pressure put on women by men. This song is a satire of workout mixtapes – it’s upbeat and has steady rhythm, making it excellent to exercise to. The song doesn’t actually give much in the way of workout advice, though, other than recommending sit-ups and crunches.\n\nKanye talks about how women are only valued for their bodies, and work out in an effort to “pull a rapper, an NBA player, man, at least a dude with a car."
+  },
+  {
+    "title": "Look on Down From the Bridge",
+    "artist": "Mazzy Star",
+    "tags": {
+      "dream pop": 1.0,
+      "melancholy": 0.92,
+      "rick and morty": 0.27,
+      "the sopranos": 0.27,
+      "chillout": 0.1,
+      "female vocalists": 0.07,
+      "sad": 0.07,
+      "slowcore": 0.01,
+      "90s": 0.01,
+      "soundtrackgdchill": 0.01
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "\"Look on Down from the Bridge\" is a tale of grief and longing. It speaks of looking back on the life that was left behind, the people and places that one was connected to, and of being unable to say goodbye to what they have lost. The speaker of the song is looking down from a bridge and takes comfort in knowing that everything beneath them carries on as normal, while they have moved on and changed. Although they have moved on, they still yearn for something which they can no longer have."
+  },
+  {
+    "title": "Exit Music (for a Film)",
+    "artist": "Radiohead",
+    "tags": {
+      "alternative": 1.0,
+      "alternative rock": 0.92,
+      "melancholy": 0.45,
+      "rock": 0.44,
+      "radiohead": 0.18,
+      "sad": 0.1,
+      "90s": 0.1,
+      "beautiful": 0.03,
+      "british": 0.02,
+      "indie": 0.02
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "Radiohead was in the middle of their 1996 tour when they were approached by director Baz Luhrmann to record a song meant for his upcoming film, Romeo + Juliet.\n\nThe band was shown the final thirty minutes of the film and were instantly driven to inspiration. According to Thom Yorke, “When we saw the scene in which Claire Danes holds the Colt .45 against her head, we started working on the song immediately.”\n\nThe result was “Exit Music (For A Film)”, a chillingly gentle song that bursts into a haunting crescendo of emotion."
+  },
+  {
+    "title": "Your face",
+    "artist": "Wisp",
+    "tags": {
+      "shoegaze": 1.0,
+      "melancholy": 0.64,
+      "dream pop": 0.11,
+      "wisp": 0.11,
+      "midrift": 0.05,
+      "zoomergaze": 0.05,
+      "hardrock": 0.01,
+      "dreampop": 0.01,
+      "me": 0.01,
+      "cas": 0.01
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "\"Your face\" is the debut single by American musician Wisp. It was released on April 4, 2023, as the first single from her debut EP Pandora.\n\nThe song has been described as shoegaze and alternative rock. Steffanee Wang of Nylon described the song as having \"a banging guitar line and crashing waves of drums and vocals\". In a publication by Complex, Wisp described how her long-standing love for listening to music led to her becoming an \"active participant\" when she recorded \"Your face\""
+  },
+  {
+    "title": "Go Slowly",
+    "artist": "Radiohead",
+    "tags": {
+      "alternative": 1.0,
+      "beautiful": 0.95,
+      "melancholy": 0.63,
+      "alternative rock": 0.59,
+      "radiohead": 0.2,
+      "british": 0.18,
+      "rock": 0.08,
+      "art rock": 0.02,
+      "dreamy": 0.02,
+      "late night music": 0.02
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "Track Three from the In Rainbows' Discbox Bonus CD."
+  },
+  {
+    "title": "Lilac Wine",
+    "artist": "Jeff Buckley",
+    "tags": {
+      "singer-songwriter": 1.0,
+      "rock": 1.0,
+      "melancholy": 0.56,
+      "mellow": 0.38,
+      "beautiful": 0.15,
+      "cover": 0.15,
+      "jeff buckley": 0.15,
+      "90s": 0.04,
+      "alternative": 0.03,
+      "alternative rock": 0.03
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "Lilac Wine is a song with words & music by James Shelton (Lilac Wine, 1950) - introduced by Hope Foye (\"Lilac Wine\", in the short-lived theatre musical revue, \"Dance Me a Song\"). It was covered by: Eartha Kitt (Lilac Wine, 1953), Helen Merrill (Lilac Wine, on \"Helen Merrill with Strings\", 1955), Judy Henske (\"Lilac Wine\", on her eponymous début LP, 1963), Nina Simone (\"Lilac Wine\", on \"Wild Is the Wind\", 1966), Elkie Brooks (Lilac Wine, on \"Pearls\""
+  },
+  {
+    "title": "Old Money",
+    "artist": "Lana Del Rey",
+    "tags": {
+      "love at first listen": 1.0,
+      "alternative": 1.0,
+      "indie": 0.47,
+      "melancholy": 0.47,
+      "pop": 0.12,
+      "beautiful": 0.06,
+      "dream pop": 0.06,
+      "chamber pop": 0.02,
+      "lana del rey": 0.02,
+      "haunting": 0.01
+    },
+    "seed_tags": [
+      "melancholy"
+    ],
+    "bio": "\"Old Money\" is a song by Lana Del Rey written with Robbie Fitzsimmons and Dan Heath. It is featured as the tenth track on Del Rey's second major-label studio album, Ultraviolence. The lyrics explore the feelings of growing old, feeling lonely and not getting over somebody.\n\nOn Ultraviolence audio commentary, Lana said: \"Old Money is probably one of the tracks on the record that’s the most idyllic of them all. It’s more based in kind of, fantastical snapshots I have of being on the corner of Hollywood and Vine"
+  },
+  {
+    "title": "Can't Take My Eyes Off You",
+    "artist": "Frankie Valli",
+    "tags": {
+      "oldies": 1.0,
+      "romantic": 0.52,
+      "love": 0.24,
+      "easy listening": 0.2,
+      "frankie valli": 0.08,
+      "60s": 0.08,
+      "1967": 0.05,
+      "love songs": 0.01,
+      "male vocalist": 0.01,
+      "american": 0.01
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "\"Can't Take My Eyes Off You\" is a 1967 song written by Bob Crewe and Bob Gaudio. It was recorded and released as a single by Frankie Valli. The song was among his biggest hits, earning a gold record and reaching No. 2 on the Billboard Hot 100 for a week. Gaudio was a bandmate of Valli's in the Four Seasons. It was Valli's biggest solo hit until he hit No. 1 in 1975 with \"My Eyes Adored You\".\n\nGaudio, an original member of the Four Seasons, refers to \"Eyes\" as \"the one that almost got away\" until Windsor"
+  },
+  {
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "tags": {
+      "pop": 1.0,
+      "romantic": 0.64,
+      "katy perry birthday": 0.33,
+      "katy perry": 0.33,
+      "love at first listen": 0.12,
+      "10 of 10 stars": 0.06,
+      "2015": 0.06,
+      "disco": 0.01,
+      "birthday": 0.01,
+      "2010s": 0.01
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "“Sugar” is a song by American pop-rock band Maroon 5, released on January 13, 2015, as the third single from their fifth studio album, V (2014). Written by Adam Levine, Jacob Kasher Hindlin, Mike Posner, Ammo, and producers Cirkut and Dr. Luke, the song became one of the band’s biggest commercial successes and is widely known for its catchy hook and playful music video.\n\nBackground\nSugar was developed as a feel-good pop track, inspired by the upbeat, funky vibes of disco and soul music."
+  },
+  {
+    "title": "Earned It (Fifty Shades of Grey)",
+    "artist": "The Weeknd",
+    "tags": {
+      "romantic": 1.0,
+      "soul": 0.51,
+      "2015": 0.34,
+      "canadian": 0.22,
+      "rnb": 0.11,
+      "r&b": 0.11,
+      "soundtrack": 0.11,
+      "pop": 0.02,
+      "male vocalists": 0.02,
+      "the weeknd": 0.02
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "\"Earned It (Fifty Shades of Grey)\" or simply \"Earned It\" is a song by singer-songwriter the Weeknd, released on December 23, 2014 as the lead single from the soundtrack to the 2015 film 'Fifty Shades Of Grey', the chamber pop and R&B track was later included on the Weeknd's second album Beauty Behind the Madness. \n\nThe Weeknd was involved in the Fifty Shades Of Grey project very early on. Tom Mackay, a manager at Republic Records, explained: \"He worked on a number of songs for a number of scenes."
+  },
+  {
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "tags": {
+      "80s": 1.0,
+      "pop": 0.8,
+      "romantic": 0.37,
+      "george michael": 0.33,
+      "love": 0.14,
+      "ballad": 0.06,
+      "soul": 0.05,
+      "saxophone": 0.01,
+      "1984": 0.01,
+      "love song": 0.01
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "Careless Whisper is a song written by George Michael and Andrew Ridgeley as early as 1981. It was released as a standalone single on 23 July 1984 before being included on the 1984 Wham! album Make It Big, the single release was credited either to Wham! featuring George Michael (in North America and several other countries) or solely to George Michael (in the United Kingdom and some European countries) as it became apparent, that at some point in the near future, Michael would be embarking on a solo career."
+  },
+  {
+    "title": "Thinking of You",
+    "artist": "Katy Perry",
+    "tags": {
+      "pop": 1.0,
+      "katy perry": 0.53,
+      "female vocalists": 0.35,
+      "love": 0.28,
+      "romantic": 0.13,
+      "pop rock": 0.08,
+      "ballad": 0.06,
+      "rock": 0.01,
+      "sad": 0.01,
+      "thinking of you": 0.01
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "\"Thinking of You\" was the third single from Katy's debut album \"One Of The Boys\". To promote the single, Katy appeared on many TV shows to promote the single. Some of these shows included: The Ellen DeGeneres Show, The Early Show, and Last Call with Carson Daly. \"Thinking of You\" debuted at number 79 on the U.S. Billboard Hot 100. It later rose to number 29 and stayed there for three consecutive weeks. It became Perry's first single to peak outside the top ten. As of August 2013, the song has sold 1,079,000 downloads in the United States."
+  },
+  {
+    "title": "A Man Without Love",
+    "artist": "Engelbert Humperdinck",
+    "tags": {
+      "oldies": 1.0,
+      "60s": 0.82,
+      "easy listening": 0.43,
+      "romantic": 0.31,
+      "love": 0.05,
+      "engelbert": 0.05,
+      "pop": 0.03,
+      "male vocalists": 0.01,
+      "crooners": 0.01,
+      "a man without love": 0.01
+    },
+    "seed_tags": [
+      "romantic"
+    ],
+    "bio": "English language cover of Anna Identici's Quando m'innamoro."
+  },
+  {
+    "title": "Break Stuff",
+    "artist": "Limp Bizkit",
+    "tags": {
+      "nu metal": 1.0,
+      "rapcore": 0.7,
+      "rock": 0.35,
+      "metal": 0.32,
+      "alternative": 0.14,
+      "limp bizkit": 0.07,
+      "angry": 0.05,
+      "rap metal": 0.01,
+      "kick": 0.01,
+      "90s": 0.01
+    },
+    "seed_tags": [
+      "angry"
+    ],
+    "bio": "\"Break Stuff\" is a song by the American band Limp Bizkit. It was released as the fourth and final single from their second studio album \"Significant Other\" (1999). The single was issued alongside \"N 2 Gether Now\" and has remained a regular part of the band’s live performances.\n\nThe music video was filmed at Skatelab. It features the band members in scenes where they are both playing and not playing instruments, including sequences in which they switch instruments among themselves."
+  },
+  {
+    "title": "Get Gone",
+    "artist": "Fiona Apple",
+    "tags": {
+      "piano": 1.0,
+      "singer-songwriter": 0.94,
+      "female vocalists": 0.62,
+      "alternative": 0.4,
+      "angry": 0.12,
+      "fiona apple": 0.12,
+      "female": 0.09,
+      "melancholy": 0.03,
+      "piano rock": 0.02,
+      "rock": 0.01
+    },
+    "seed_tags": [
+      "angry"
+    ],
+    "bio": "\"Get Gone\" is a powerful song about leaving a toxic relationship. In the first verse, the narrator confronts her partner, telling him to leave and take his \"game\" with him because she is not interested. In the pre-chorus and chorus, the narrator expresses her frustration that the partner won't admit to their problems and that she needs him out of her life. Despite having done all she could for the relationship, she realizes her partner's lack of care for her and decides it's time to move on."
+  },
+  {
+    "title": "The Way I Am",
+    "artist": "Eminem",
+    "tags": {
+      "rap": 1.0,
+      "hip-hop": 0.81,
+      "eminem": 0.45,
+      "hip hop": 0.28,
+      "angry": 0.09,
+      "00s": 0.05,
+      "aggressive": 0.03,
+      "2000": 0.01,
+      "gangsta rap": 0.01,
+      "vinyl scratches": 0.01
+    },
+    "seed_tags": [
+      "angry"
+    ],
+    "bio": "\"The Way I Am\" is a song by American rapper Eminem’ from his third album The Marshall Mathers LP. It was released as the second single from the album on October 3, 2000. It is also featured on his 2005 compilation album, Curtain Call: The Hits. In the tradition of most of Eminem's follow-up singles, \"The Way I Am\" is one of the rare songs for which he has sole songwriting credit. It features a much darker and emotionally driven sound than the album's lead single \"The Real Slim Shady\"."
+  },
+  {
+    "title": "Lust",
+    "artist": "Lil Skies",
+    "tags": {
+      "cloud rap": 1.0,
+      "nostalgic": 0.25,
+      "nostalgia": 0.17,
+      "pop rap": 0.17,
+      "trap": 0.08,
+      "plugg": 0.08,
+      "emo rap": 0.08,
+      "lil skies": 0.03
+    },
+    "seed_tags": [
+      "nostalgic"
+    ],
+    "bio": "This is the third single to be dropped prior to Life of a Dark Rose’s full release on January 10th, 2018. The track’s upbeat trap instrumental gives it the perfect party/turn up vibe."
+  },
+  {
+    "title": "Over My Dead Body",
+    "artist": "Drake",
+    "tags": {
+      "rap": 1.0,
+      "hip-hop": 0.77,
+      "hip hop": 0.37,
+      "smooth": 0.17,
+      "nostalgic": 0.05,
+      "canadian": 0.05,
+      "loved": 0.05,
+      "drake": 0.01,
+      "2011": 0.01,
+      "pop rap": 0.01
+    },
+    "seed_tags": [
+      "nostalgic"
+    ],
+    "bio": "\"Over My Dead Body\" is a song by Canadian rapper Drake from his second studio album, Take Care. The song serves as the opening track from the album, and was written by Drake, Noah \"40\" Shebib, Anthony Palman and Canadian singer-songwriter Chantal Kreviazuk; Shebib provided the song's production, with Kreviazuk providing co-production and additional vocals.\n\nThe introductory track finds Drake luxuriating in his own success and clapping back at the haters… or is that luxuriating in the haters and clapping back at his own success?"
+  },
+  {
+    "title": "Someone To Spend Time With",
+    "artist": "Los Retros",
+    "tags": {
+      "nostalgic": 1.0,
+      "indie": 1.0,
+      "latino": 0.66,
+      "gilles peterson": 0.66,
+      "hypnagogic pop": 0.33
+    },
+    "seed_tags": [
+      "nostalgic"
+    ],
+    "bio": "This song describes the need to be with someone.\n\nBoth Mauri and Melisa state the need for someone else. Mauri contemplates whether he’s “waited too long” for the right person to come by. Melisa states that she feels cold because no one loves her enough to make her feel warm inside."
+  }
+]
