@@ -1,0 +1,57 @@
+---
+title: Music Recommender System — Architecture
+---
+%% Offline corpus build (Last.fm retrieval) -> Online request
+%% (retrieve -> ground -> generate) -> human/test checkpoints
+flowchart TD
+
+    subgraph OFFLINE["OFFLINE: Corpus Building (run once / refreshed periodically)"]
+        direction TB
+        seedTags["Seed genre + mood tags\n(pop, rock, lofi, chill, happy, ...)"]
+        lastfmSearch["Last.fm API\ntag.getTopTracks"]
+        candidates["Candidate tracks\n(artist, title)"]
+        dedupe["Dedupe by (artist, title)"]
+        tagFetch["Last.fm API\ntrack.getTopTags / track.getInfo"]
+        corpusCheck{{"Human spot-check:\ntag coverage sane?\n(mood tags are sparse/noisy)"}}
+        corpus[("Local cached corpus\ndata/songs_real.json\nreal songs + weighted tags + bio")]
+
+        seedTags --> lastfmSearch --> candidates --> dedupe --> tagFetch --> corpusCheck --> corpus
+    end
+
+    subgraph ONLINE["ONLINE: Recommendation Request"]
+        direction TB
+        userInput["User input\nUserProfile: genre, mood,\nenergy, likes_acoustic"]
+        expand["expand_to_tag_terms()\nmap profile -> Last.fm tag vocabulary"]
+        retriever["Retriever\nscore_by_tags() over corpus\n(deterministic tag-overlap scoring)"]
+        topK["Top-k retrieved songs\n+ matched tags (grounding evidence)"]
+        contextBuilder["Context Builder\nformat evidence into\ngrounded text blocks"]
+        generator["Generator (Google Gemini)\nfunction-calling structured output\nexplain ONLY from given context"]
+        groundingCheck{{"Automated grounding check:\ndoes explanation cite only\ntags/bio present in context?"}}
+        output["Final output\ntop-k songs + grounded\nexplanations"]
+
+        userInput --> expand --> retriever
+        corpus -.reads.-> retriever
+        retriever --> topK --> contextBuilder --> generator --> groundingCheck --> output
+    end
+
+    subgraph TESTS["Testing & Human Review (checks on AI results)"]
+        direction TB
+        unitTests["pytest: tests/test_recommender.py\nadversarial profiles\n(empty, unknown genre,\nconflicting signals, out-of-range energy)"]
+        humanReview["Human review of sample outputs\n(does explanation read well?\ndoes ranking make taste sense?)"]
+    end
+
+    unitTests -. validates .-> retriever
+    corpusCheck -. flags bad tag data before it reaches .-> retriever
+    groundingCheck -. rejects/flags ungrounded text before .-> output
+    output -. sampled for .-> humanReview
+    humanReview -. feedback loop .-> seedTags
+
+    classDef human fill:#f7d488,stroke:#8a5a00,color:#3a2600,stroke-width:2px
+    classDef test fill:#bfe3c8,stroke:#1c6b3a,color:#0d3018,stroke-width:2px
+    classDef store fill:#cfe0f7,stroke:#2a5d9c,color:#12294a,stroke-width:1.5px
+    classDef ai fill:#e6d4f7,stroke:#6a2f9c,color:#2a1044,stroke-width:1.5px
+
+    class corpusCheck,groundingCheck,humanReview human
+    class unitTests test
+    class corpus store
+    class retriever,generator ai
