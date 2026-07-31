@@ -12,6 +12,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+from src.config import GEMINI_MODEL
 from src.recommender import UserProfile
 
 load_dotenv()
@@ -81,7 +82,7 @@ def extract_user_profile(user_text: str, api_key: str) -> ProfileExtractionResul
     """Use Gemini to turn free-text taste description into a UserProfile, or flag off-topic/unsafe input."""
     client = genai.Client(api_key=api_key)
     response = client.models.generate_content(
-        model="gemini-3.5-flash",
+        model=GEMINI_MODEL,
         contents=f"User input:\n<<<\n{user_text}\n>>>",
         config=types.GenerateContentConfig(
             system_instruction=EXTRACTION_SYSTEM_INSTRUCTION,

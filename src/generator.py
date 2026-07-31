@@ -24,6 +24,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+from src.config import GEMINI_MODEL
 from src.recommender import Song, UserProfile
 
 load_dotenv()
@@ -131,7 +132,7 @@ def generate_explanations(user: UserProfile, retrieved: List[Song], api_key: str
 
     client = genai.Client(api_key=api_key)
     response = client.models.generate_content(
-        model="gemini-3.5-flash",
+        model=GEMINI_MODEL,
         contents=contents,
         config=types.GenerateContentConfig(
             system_instruction=GENERATION_SYSTEM_INSTRUCTION,
