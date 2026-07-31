@@ -11,6 +11,7 @@ import os
 from typing import Callable, List, Optional
 
 from src.generator import SongExplanation, generate_explanations
+from src.grounding_check import GroundingResult, check_all_grounded
 from src.profile_extractor import extract_user_profile
 from src.recommender import Recommender, Song, UserProfile, load_corpus
 
@@ -88,11 +89,22 @@ def print_plain_recommendations(songs: List[Song]) -> None:
         print(f"{song.title} - {song.artist}")
 
 
-def print_explanations(explanations: List[SongExplanation]) -> None:
-    """LLM-mode output: title + artist + grounded explanation per song."""
+def print_explanations(
+    explanations: List[SongExplanation],
+    grounding_results: Optional[List[GroundingResult]] = None,
+) -> None:
+    """LLM-mode output: title + artist + grounded explanation per song. When a
+    grounding check result flags an explanation, prints a visible warning
+    marker citing the flagged term(s) above it, but still prints the
+    explanation - flagged text is surfaced, never silently dropped."""
     print("\nTop recommendations:\n")
-    for item in explanations:
+    if grounding_results is None:
+        grounding_results = check_all_grounded(explanations)
+    for item, result in zip(explanations, grounding_results):
         print(f"{item.song.title} - {item.song.artist}")
+        if not result.is_grounded:
+            flagged = ", ".join(f"'{t}'" for t in result.flagged_terms)
+            print(f"  ⚠ [unverified claim(s) flagged: {flagged}]")
         print(f"  {item.explanation}")
         print()
 
@@ -134,7 +146,8 @@ def run_pipeline(
     if llm_mode:
         try:
             explanations = generate_explanations(profile, recommendations, api_key)
-            print_explanations(explanations)
+            grounding_results = check_all_grounded(explanations)
+            print_explanations(explanations, grounding_results)
             return
         except Exception as e:
             print(f"\nWarning: explanation generation failed ({e}); showing plain results.")
