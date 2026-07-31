@@ -1,6 +1,6 @@
 import csv
 from typing import List, Dict, Tuple, Optional
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 @dataclass
 class Song:
@@ -25,10 +25,10 @@ class UserProfile:
     Represents a user's taste preferences.
     Required by tests/test_recommender.py
     """
-    favorite_genre: str
-    favorite_mood: str
-    target_energy: float
-    likes_acoustic: bool
+    favorite_genre: str = ""
+    favorite_mood: str = ""
+    favorite_artists: List[str] = field(default_factory=list)
+    disliked_tags: List[str] = field(default_factory=list)
 
 class Recommender:
     """
