@@ -87,6 +87,11 @@ def extract_user_profile(user_text: str, api_key: str) -> ProfileExtractionResul
             system_instruction=EXTRACTION_SYSTEM_INSTRUCTION,
             response_mime_type="application/json",
             response_json_schema=PROFILE_EXTRACTION_SCHEMA,
+            # Field extraction/classification needs no multi-step reasoning;
+            # default thinking was burning hundreds of hidden tokens per call
+            # for no quality gain (verified against model_card.md's red-team
+            # prompts, including the injection cases - guardrails still hold).
+            thinking_config=types.ThinkingConfig(thinking_budget=0),
         ),
     )
     data = json.loads(response.text)

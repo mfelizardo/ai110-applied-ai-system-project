@@ -1,4 +1,5 @@
 import json
+import re
 from typing import List, Dict, Tuple
 from dataclasses import dataclass, field
 
@@ -33,10 +34,19 @@ def load_corpus(path: str) -> List[Song]:
 
 ARTIST_MATCH_BONUS = 2.0
 PARTIAL_TAG_WEIGHT = 0.5  # applied to substring matches, vs. full weight for exact matches
+MIN_SCORE = 0.0  # songs must score above this to be recommended at all
 
 def expand_to_tag_terms(user: UserProfile) -> set:
     """Flatten a UserProfile's genre/mood into lowercase terms to match against a song's tags."""
     return {t.lower() for t in (user.favorite_genre, user.favorite_mood) if t}
+
+
+def _word_boundary_match(needle: str, haystack: str) -> bool:
+    """True if `needle` appears in `haystack` as a whole word/phrase, not merely
+    a substring that crosses a word boundary - avoids "classic" matching inside
+    "classical", or "pop" matching inside "popular", while still matching
+    "rock" inside "hard rock" or "classical" inside "modern classical"."""
+    return re.search(rf"(?<!\w){re.escape(needle)}(?!\w)", haystack) is not None
 
 def score_by_tags(user: UserProfile, song: Song) -> Tuple[float, List[str]]:
     """Score a song by tag overlap (exact + partial) and an artist-name match, penalized by disliked tags/artists."""
@@ -48,7 +58,7 @@ def score_by_tags(user: UserProfile, song: Song) -> Tuple[float, List[str]]:
         if tag in pref_terms:
             score += weight
             reasons.append(f"tag match: {tag}")
-        elif any(term in tag or tag in term for term in pref_terms):
+        elif any(_word_boundary_match(term, tag) or _word_boundary_match(tag, term) for term in pref_terms):
             score += weight * PARTIAL_TAG_WEIGHT
             reasons.append(f"partial tag match: {tag}")
 
@@ -77,8 +87,12 @@ class Recommender:
         self.songs = songs
 
     def recommend(self, user: UserProfile, k: int = 5) -> List[Song]:
-        """Score every song against the user's profile and return the top k, highest score first."""
+        """Score every song against the user's profile and return up to the top k
+        songs scoring above MIN_SCORE, highest score first. Returns fewer than k
+        (even zero) if not enough songs clear the bar - a real, honest match is
+        never padded out with irrelevant filler."""
         scored = [(song, score_by_tags(user, song)[0]) for song in self.songs]
+        scored = [pair for pair in scored if pair[1] > MIN_SCORE]
         scored.sort(key=lambda pair: pair[1], reverse=True)
         return [song for song, _ in scored[:k]]
 

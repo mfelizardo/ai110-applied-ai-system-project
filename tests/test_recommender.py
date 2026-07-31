@@ -26,7 +26,9 @@ def test_recommend_ranks_tag_matches_higher():
     rec = make_small_recommender()
     results = rec.recommend(user, k=2)
 
-    assert len(results) == 2
+    # Late Night Lofi has zero tag overlap with "pop"/"happy" (score 0.0), so
+    # MIN_SCORE excludes it rather than padding the results out to k.
+    assert len(results) == 1
     assert results[0].title == "Sunny Pop Anthem"
 
 
@@ -77,7 +79,10 @@ def test_recommend_handles_empty_profile_gracefully():
 
     results = rec.recommend(user, k=2)
 
-    assert len(results) == 2
+    # An empty profile gives every song a score of exactly 0.0 (no signal at
+    # all), which MIN_SCORE excludes - "gracefully" means returning no
+    # recommendations rather than padding out to k with meaningless picks.
+    assert len(results) == 0
     for song in rec.songs:
         score, reasons = score_by_tags(user, song)
         assert score == 0.0

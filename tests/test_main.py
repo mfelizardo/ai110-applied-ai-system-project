@@ -132,7 +132,9 @@ def test_run_pipeline_manual_mode_chosen_skips_llm_calls_even_with_api_key(monke
     mock_generate.assert_not_called()
     out = capsys.readouterr().out
     assert "Sunny Pop Anthem - Test Pop Artist" in out
-    assert "Late Night Lofi - Test Lofi Artist" in out
+    # Late Night Lofi has zero tag overlap with "pop"/"happy" (score 0.0),
+    # so MIN_SCORE filters it out rather than padding results out to k.
+    assert "Late Night Lofi - Test Lofi Artist" not in out
 
 
 def test_run_pipeline_llm_mode_chosen_without_api_key_falls_back_to_manual(monkeypatch, capsys):
