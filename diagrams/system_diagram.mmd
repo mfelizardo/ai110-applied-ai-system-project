@@ -2,7 +2,7 @@
 title: Music Recommender System — Architecture
 ---
 %% Offline corpus build (Last.fm retrieval) -> Online request
-%% (retrieve -> ground -> generate) -> human/test checkpoints
+%% (mode select -> extract/manual profile -> retrieve -> ground -> generate) -> human/test checkpoints
 flowchart TD
 
     subgraph OFFLINE["OFFLINE: Corpus Building (run once / refreshed periodically)"]
@@ -13,37 +13,64 @@ flowchart TD
         dedupe["Dedupe by (artist, title)"]
         tagFetch["Last.fm API\ntrack.getTopTags / track.getInfo"]
         corpusCheck{{"Human spot-check:\ntag coverage sane?\n(mood tags are sparse/noisy)"}}
-        corpus[("Local cached corpus\ndata/songs_real.json\nreal songs + weighted tags + bio")]
+        corpus[("Local cached corpus\ndata/songs_real.json\n222 real songs + weighted tags + bio")]
 
         seedTags --> lastfmSearch --> candidates --> dedupe --> tagFetch --> corpusCheck --> corpus
     end
 
-    subgraph ONLINE["ONLINE: Recommendation Request"]
+    subgraph ONLINE["ONLINE: Recommendation Request (src/main.py run_pipeline)"]
         direction TB
-        userInput["User input\nUserProfile: genre, mood,\nenergy, likes_acoustic"]
-        expand["expand_to_tag_terms()\nmap profile -> Last.fm tag vocabulary"]
-        retriever["Retriever\nscore_by_tags() over corpus\n(deterministic tag-overlap scoring)"]
-        topK["Top-k retrieved songs\n+ matched tags (grounding evidence)"]
-        contextBuilder["Context Builder\nformat evidence into\ngrounded text blocks"]
-        generator["Generator (Google Gemini)\nfunction-calling structured output\nexplain ONLY from given context"]
-        groundingCheck{{"Automated grounding check:\ndoes explanation cite only\ntags/bio present in context?"}}
-        output["Final output\ntop-k songs + grounded\nexplanations"]
+        modeChoice{{"choose_mode():\nuser picks Manual vs LLM"}}
 
-        userInput --> expand --> retriever
+        manualEntry["gather_manual_profile()\nprompt each field directly\n(no API key touched)"]
+
+        userText["Free-text taste description"]
+        extractProfile["extract_user_profile() (Gemini)\nuser text framed as untrusted data;\nflags off-topic + prompt-injection input,\nincl. dictated field-value injection"]
+        clarify{{"needs_clarification?\n(off-topic/unsafe)"}}
+
+        profile["UserProfile\nfavorite_genre, favorite_mood,\nfavorite_artists, disliked_tags"]
+
+        retriever["Recommender.recommend()\nscore_by_tags() over corpus\n(deterministic tag-overlap scoring)"]
+        topK["Top-k retrieved songs\n+ matched tags (grounding evidence)"]
+        contextBuilder["build_context_block()\nformat each song's real tags/bio\ninto grounding text"]
+        generator["generate_explanations() (Gemini)\nstructured JSON output;\nexplain ONLY from given context;\ntreats UserProfile fields as untrusted\n(2nd-order injection guard)"]
+        groundingCheck{{"check_all_grounded():\ndeterministic regex check -\nflags claims absent from that song's\nown title/artist/tags/bio"}}
+
+        llmOutput["print_explanations()\ntitle + artist + explanation\n(flags unverified claims inline)"]
+        plainOutput["print_plain_recommendations()\ntitle + artist only"]
+
+        modeChoice -->|"1: Manual"| manualEntry --> profile
+        modeChoice -->|"2: LLM"| userText --> extractProfile --> clarify
+        clarify -->|clarified| profile
+        clarify -.->|"needs_clarification:\nreprompt"| userText
+
+        profile --> retriever
         corpus -.reads.-> retriever
-        retriever --> topK --> contextBuilder --> generator --> groundingCheck --> output
+        retriever --> topK
+
+        topK -->|LLM mode| contextBuilder --> generator --> groundingCheck --> llmOutput
+        topK -->|"Manual mode, or any\nLLM step fails at runtime"| plainOutput
+
+        extractProfile -.fails at runtime.-> manualEntry
+        generator -.fails at runtime.-> plainOutput
     end
 
     subgraph TESTS["Testing & Human Review (checks on AI results)"]
         direction TB
-        unitTests["pytest: tests/test_recommender.py\nadversarial profiles\n(empty, unknown genre,\nconflicting signals, out-of-range energy)"]
-        humanReview["Human review of sample outputs\n(does explanation read well?\ndoes ranking make taste sense?)"]
+        unitTests["pytest -v\ntest_recommender, test_profile_extractor,\ntest_generator, test_grounding_check,\ntest_main, test_lastfm_corpus\n(all mocked - no network/API calls)"]
+        redteam["python -m src.redteam_extractor\nlive-model red-team CLI\n(manual adversarial/injection probing)"]
+        humanReview["Human review of sample outputs +\nmodel_card.md red-team analysis"]
     end
 
     unitTests -. validates .-> retriever
+    unitTests -. validates .-> extractProfile
+    unitTests -. validates .-> generator
+    unitTests -. validates .-> groundingCheck
+    redteam -. probes live model .-> extractProfile
     corpusCheck -. flags bad tag data before it reaches .-> retriever
-    groundingCheck -. rejects/flags ungrounded text before .-> output
-    output -. sampled for .-> humanReview
+    groundingCheck -. rejects/flags ungrounded text before .-> llmOutput
+    llmOutput -. sampled for .-> humanReview
+    redteam -. findings feed .-> humanReview
     humanReview -. feedback loop .-> seedTags
 
     classDef human fill:#f7d488,stroke:#8a5a00,color:#3a2600,stroke-width:2px
@@ -51,7 +78,7 @@ flowchart TD
     classDef store fill:#cfe0f7,stroke:#2a5d9c,color:#12294a,stroke-width:1.5px
     classDef ai fill:#e6d4f7,stroke:#6a2f9c,color:#2a1044,stroke-width:1.5px
 
-    class corpusCheck,groundingCheck,humanReview human
-    class unitTests test
+    class corpusCheck,groundingCheck,humanReview,modeChoice human
+    class unitTests,redteam test
     class corpus store
-    class retriever,generator ai
+    class retriever,generator,extractProfile ai
